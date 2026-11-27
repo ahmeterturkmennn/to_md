@@ -1,0 +1,29 @@
+{
+  "status": "checks_passed_review_required",
+  "statistics": {
+    "frontmatter_blocks_removed": 1,
+    "inline_math_replacements": 43,
+    "text_blocks": 54,
+    "numeric_citation_groups_removed": 44,
+    "author_funding_footnotes_removed": 3,
+    "figures": 11,
+    "continuation_blocks_joined": 4,
+    "page_numbers_removed": 1,
+    "formula_glyph_corrections": 7,
+    "display_equations": 12,
+    "tables": 4,
+    "acknowledgments_or_dedications_removed": 1,
+    "references_sections_removed": 1
+  },
+  "errors": [],
+  "warnings": [
+    "Formula LaTeX is generated from PDF crops; verify every equation against the PDF.",
+    "Inline math in explicit native math fonts is recovered where possible; other fonts/scans still require review.",
+    "Numeric citation removal is heuristic; review mathematical intervals and numeric bracket expressions.",
+    "Table cell alignment, merged cells, units and notes require visual verification.",
+    "Detected figure count may differ from numbered figure count if panels are split by the layout model."
+  ],
+  "html_used": false,
+  "gpt_api_used": false,
+  "manual_review_required": true
+}

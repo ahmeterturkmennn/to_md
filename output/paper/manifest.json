@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "script_version": "2.0.0-stage1",
+  "source_pdf": "paper.pdf",
+  "source_pdf_sha256": "9a2803d2625a7385c70a3abdbbf4ca22a47cc34f267379733fbb8abc31df34b4",
+  "pdf_pages": 5,
+  "document_inputs": [
+    "local_pdf"
+  ],
+  "settings": {
+    "ocr_enabled": false,
+    "device": "cuda",
+    "threads": 4,
+    "formula_model": "docling-project/CodeFormulaV2",
+    "html_used": false,
+    "document_remote_api_used": false
+  },
+  "package_versions": {
+    "docling": "2.154.0",
+    "docling-core": "2.108.0",
+    "docling-ibm-models": "4.0.5",
+    "transformers": "5.20.2",
+    "torch": "2.11.0+cu130",
+    "PyMuPDF": "2.2"
+  },
+  "reading_order": "Docling layout/reading-order model, from PDF pages",
+  "reference_numbers_found": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "items": [
+    {
+      "kind": "figure",
+      "path": "figures/fig_001.png",
+      "caption": "Fig. 1. Proposed complete framework for radar pulse detection and classification.",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            47.29185910871365,
+            362.5856018066406,
+            291.26757284382046,
+            461.96136474609375
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "56c41b6d1c8d627cdf596db4ddb734e6c99598a43e9cd65dd240d26dd83638d7",
+      "placeholder_char_offset": 5872
+    },
+    {
+      "kind": "equation",
+      "id": "eq_001",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            77.1779686,
+            696.27954456,
+            261.64080838999996,
+            718.357303
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ST F T (t′ , w) = ∫ t [f(t) · W (t - t′ )] · e-j2πwt",
+      "raw_model_latex": "S T F T ( t ^ { ^ { \\prime } } , w ) = \\int _ { t } [ f ( t ) \\cdot W ( t - t ^ { ^ { \\prime } } ) ] \\cdot e ^ { - j 2 \\pi w t }",
+      "native_glyph_agreement_before_reconciliation": 0.9412,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "figure",
+      "path": "figures/fig_002.png",
+      "caption": "Fig. 2. Convolutional neural network structure used in complete framework. Model consists of three convolutional layers and class probabilities are provided after softmax. Numbers on convolutional filters denote the number of convolutional filters.",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            116.81400299072266,
+            98.05399322509766,
+            155.88600158691406,
+            222.95798200000002
+          ],
+          "panel_count": 24
+        }
+      ],
+      "review_required": true,
+      "sha256": "2a54757a867d8f8870655c0e02201bb2ece1db85c8d7f25bada25ef6c053d9cc",
+      "placeholder_char_offset": 9808
+    },
+    {
+      "kind": "figure",
+      "path": "figures/fig_003.png",
+      "caption": "Fig. 3. Examples of all modulations under different SNR. Modulation types are in the order given in Table I from up to bottom while SNR values are -10, 0 and 10 dB from left to right.",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            119.51399993896484,
+            259.5140075683594,
+            219.4860076904297,
+            668.603582
+          ],
+          "panel_count": 30
+        }
+      ],
+      "review_required": true,
+      "sha256": "fa5983a41f87527590b5895d59e48bdfce6508dbbdc2727b6f10532c4ac8d11c",
+      "placeholder_char_offset": 10081
+    },
+    {
+      "kind": "table",
+      "path": "tables/table_001.txt",
+      "caption": "TABLE I MODULATION TYPES",
+      "rows": 1,
+      "columns": 2,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            309.36168996106863,
+            288.2585144042969,
+            540.9654747326742,
+            372.7366027832031
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "56a1aaf9aa41afbca2be815a3929037b6f1541d4f3afecb55aec7e35357fba86",
+      "placeholder_char_offset": 10289
+    },
+    {
+      "kind": "table",
+      "path": "tables/table_002.txt",
+      "caption": "TABLE II CONFUSION MATRIX FOR -10 DB SNR",
+      "rows": 10,
+      "columns": 11,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            51.126795660697375,
+            111.55530548095703,
+            543.8019676403072,
+            226.90631103515625
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "fcaf01aa7b0e3b03548deffe8c33a6805e858118d79e58d29fcfab2627508088",
+      "placeholder_char_offset": 11766
+    },
+    {
+      "kind": "table",
+      "path": "tables/table_003.txt",
+      "caption": "TABLE III CONFUSION MATRIX FOR 0 DB SNR",
+      "rows": 10,
+      "columns": 11,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            51.17280927619679,
+            266.1094665527344,
+            543.6893832417943,
+            381.34637451171875
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "2cae4f172b3816653ddd0bbf9ef5f92ba43013a656ab6fdf5011bb5944005a80",
+      "placeholder_char_offset": 11790
+    },
+    {
+      "kind": "table",
+      "path": "tables/table_004.txt",
+      "caption": "TABLE IV CONFUSION MATRIX FOR 10 DB SNR",
+      "rows": 10,
+      "columns": 11,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            47.89190667530035,
+            420.3609924316406,
+            546.8078552655726,
+            535.5947875976562
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "d3cd40bcf1e8d7192f28b9de0c3dd1251c9ba8a1cc0fb56d6378c6eea6bdc10e",
+      "placeholder_char_offset": 11814
+    },
+    {
+      "kind": "table",
+      "path": "tables/table_005.txt",
+      "caption": "TEST",
+      "rows": 9,
+      "columns": 3,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            105.28142284674934,
+            121.95133972167969,
+            232.38416471852554,
+            242.8363037109375
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "baab98a2bf3ccba9bdd94a507307514f59547f493ceec007a5c005228d0752b8",
+      "placeholder_char_offset": 13573
+    }
+  ]
+}

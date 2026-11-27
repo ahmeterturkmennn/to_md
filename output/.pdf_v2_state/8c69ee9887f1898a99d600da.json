@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "output": "/kaggle/working/output/2611.33077v1",
+  "stage": "/kaggle/working/output/.2611.33077v1.v2-partial",
+  "fingerprint": {
+    "source_pdf_sha256": "cf5bc225061e17e8b81ce46c164db061d1671ace687f050a1c87e84a03205cfc",
+    "source_pdf_name": "2611.33077v1.pdf",
+    "script_sha256": "acdc315aa0f10af718c856a3a06d38ac0a9b1318147bf3e8fea36d94483bf2e6",
+    "packages": {
+      "docling": "2.154.0",
+      "docling-slim": "2.154.0",
+      "docling-core": "2.108.0",
+      "docling-ibm-models": "4.0.5",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "transformers": "5.20.2",
+      "PyMuPDF": "2.2",
+      "pylatexenc": "2.11",
+      "onnxruntime": "1.32.0"
+    },
+    "device": "cuda",
+    "threads": 4
+  },
+  "artifacts": {
+    "intermediate.md": {
+      "bytes": 102191,
+      "sha256": "cf32794dcc17e40191a32b2f639621f06e815c26a841c52a601406ea688a685a"
+    },
+    "manifest.json": {
+      "bytes": 166561,
+      "sha256": "7b222b5da6056bab811dfd79641c529ec0f444135e51ca60cab260710d870b8d"
+    },
+    "parsed_document.json": {
+      "bytes": 14696505,
+      "sha256": "c46e40c9d31f6c5dda07bf53408385b9954f55cc24511600a041ccf5ee864537"
+    },
+    "quality_report.json": {
+      "bytes": 1019,
+      "sha256": "d3ed0e9d4e4a3a831c190844218dfb676ceb0f5dd1bcc7f6094ec57d9223dd22"
+    }
+  },
+  "pdf_pages": 27
+}

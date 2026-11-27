@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "script_version": "2.0.0-stage1",
+  "source_pdf": "medical_compression.pdf",
+  "source_pdf_sha256": "bd7617701ad8a87e7cfd4286f4924a351b007b652404c6eef5bbaf887badcaee",
+  "pdf_pages": 7,
+  "document_inputs": [
+    "local_pdf"
+  ],
+  "settings": {
+    "ocr_enabled": false,
+    "device": "cuda",
+    "threads": 4,
+    "formula_model": "docling-project/CodeFormulaV2",
+    "html_used": false,
+    "document_remote_api_used": false
+  },
+  "package_versions": {
+    "docling": "2.154.0",
+    "docling-core": "2.108.0",
+    "docling-ibm-models": "4.0.5",
+    "transformers": "5.20.2",
+    "torch": "2.11.0+cu130",
+    "PyMuPDF": "2.2"
+  },
+  "reading_order": "Docling layout/reading-order model, from PDF pages",
+  "reference_numbers_found": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "items": [
+    {
+      "kind": "figure",
+      "path": "figures/fig_001.png",
+      "caption": "Figure 1: Left) 25th, 50th, and 75th percentile compression rates across 80 colonoscopy videos for difference QP values of H264 and HEVC. Middle) Frame compression frame quality, as measured by PSNR-CbCr. See Appendix for other metrics. Right) Polyp detector performance as a function of compression factor.",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            113.3949966430664,
+            69.0001449584961,
+            498.6063232421875,
+            160.923184
+          ],
+          "panel_count": 3
+        }
+      ],
+      "review_required": true,
+      "sha256": "a14cb934256925aa23c08957cb89058fb778d84e9be1fce9dbfba9e04d2cdd15",
+      "placeholder_char_offset": 2768
+    },
+    {
+      "kind": "figure",
+      "path": "figures/fig_002.png",
+      "caption": "Figure 2: Qualities measured by PSNR-CbCr. Concatenated images are original frame on the left, compressed on the right. Left upper (lower)) Worst compressed frames by H264 (HEVC) QP40. Right upper (lower)) Worst compressed frames by H264 (HEVC) QP40 that have a polyp. 3rd row) A high level description of learned neural video compression (diagram from ).",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            143.35699462890625,
+            69.00080871582031,
+            468.6424560546875,
+            328.6471839999999
+          ],
+          "panel_count": 5
+        }
+      ],
+      "review_required": true,
+      "sha256": "b4d33e4cbad2858b3b893fffcef9b7fd996609b8871771899a4e1e5c682f16f3",
+      "placeholder_char_offset": 7110
+    }
+  ]
+}

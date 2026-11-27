@@ -1,0 +1,4587 @@
+{
+  "schema_version": 1,
+  "script_version": "2.0.0-stage1",
+  "source_pdf": "2611.33077v1.pdf",
+  "source_pdf_sha256": "cf5bc225061e17e8b81ce46c164db061d1671ace687f050a1c87e84a03205cfc",
+  "pdf_pages": 27,
+  "document_inputs": [
+    "local_pdf"
+  ],
+  "settings": {
+    "ocr_enabled": false,
+    "device": "cuda",
+    "threads": 4,
+    "formula_model": "docling-project/CodeFormulaV2",
+    "html_used": false,
+    "document_remote_api_used": false
+  },
+  "package_versions": {
+    "docling": "2.154.0",
+    "docling-core": "2.108.0",
+    "docling-ibm-models": "4.0.5",
+    "transformers": "5.20.2",
+    "torch": "2.11.0+cu130",
+    "PyMuPDF": "2.2"
+  },
+  "reading_order": "Docling layout/reading-order model, from PDF pages",
+  "reference_numbers_found": [],
+  "items": [
+    {
+      "kind": "equation",
+      "id": "eq_001",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            188.58100000000002,
+            522.9996447484375,
+            406.69645449000006,
+            532.6323800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dα(X, Y ) = X(α(Y )) - Y (α(X)) - α([X, Y ]).",
+      "raw_model_latex": "d \\alpha ( X , Y ) = X ( \\alpha ( Y ) ) - Y ( \\alpha ( X ) ) - \\alpha ( | X , Y | ) .",
+      "native_glyph_agreement_before_reconciliation": 0.9355,
+      "glyph_corrections": [
+        {
+          "before": "|",
+          "after": "]",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "|",
+          "after": "[",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_002",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            256.754,
+            560.4396447484374,
+            338.52173452999995,
+            571.1667065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LX = dιX + ιXd.",
+      "raw_model_latex": "\\mathcal { L } _ { X } = d \\iota _ { X } + \\iota _ { X } d .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_003",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            78.09400000000001,
+            639.0006447484375,
+            371.44592334999993,
+            649.7267065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(1.1) (∇Xϕ)Y = g(X, Y )ξ - α(Y )X.",
+      "raw_model_latex": "( \\nabla _ { X } \\phi ) Y = g ( X , Y ) \\xi - \\alpha ( Y ) X .",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_004",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            189.294,
+            752.5724363484375,
+            405.98692998999996,
+            766.7387065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "bi = Ω♭i : V -→ V ∗ , v ↦-→ ιvΩi = Ωi(v, ·),",
+      "raw_model_latex": "b _ { i } = \\Omega _ { i } ^ { \\flat } \\colon V \\longrightarrow V ^ { * } , \\quad v \\longmapsto \\iota _ { v } \\Omega _ { i } = \\Omega _ { i } ( v , \\cdot ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.8235,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_005",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            78.09400000000002,
+            99.65261574843748,
+            345.53554797999993,
+            114.35870656515215
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.1) b-1 i ◦ bj = -b-1 j ◦ bi.",
+      "raw_model_latex": "b _ { i } ^ { - 1 } \\circ b _ { j } = - b _ { j } ^ { - 1 } \\circ b _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.6667,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_006",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            78.09399999999991,
+            140.8346157484375,
+            427.69854797999994,
+            155.54170656515214
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.2) Ii := -b-1 j ◦ bk : V -→ V, Gi := bi ◦ Ii : V -→ V ∗ .",
+      "raw_model_latex": "I _ { i } \\colon = - b _ { j } ^ { - 1 } \\circ b _ { k } \\colon V \\longrightarrow V , \\quad G _ { i } \\colon = b _ { i } \\circ I _ { i } \\colon V \\longrightarrow V ^ { * } .",
+      "native_glyph_agreement_before_reconciliation": 0.7536,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_007",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            78.094,
+            182.38151064843748,
+            400.65901635,
+            193.20238004843748
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.3) g : V × V -→ R, g(v, w) := (G(v))(w).",
+      "raw_model_latex": "g \\colon V \\times V \\longrightarrow \\mathbb { R } , \\quad g ( v , w ) \\colon = ( G ( v ) ) ( w ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8519,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_008",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            206.387,
+            229.31361574843743,
+            388.3897851699999,
+            243.52770656515213
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "I 2 i = - IdV , Ii ◦ Ij = Ik = -Ij ◦ Ii",
+      "raw_model_latex": "I _ { i } ^ { 2 } = - \\, I d _ { V } , \\quad I _ { i } \\circ I _ { j } = I _ { k } = - I _ { j } \\circ I _ { i }",
+      "native_glyph_agreement_before_reconciliation": 0.8696,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_009",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            78.09399999999995,
+            282.2826447484375,
+            410.7814673599999,
+            292.9567065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.4) Ωi(v, w) = g(v, Iiw), g(v, w) = -Ωi(v, Iiw).",
+      "raw_model_latex": "\\Omega _ { i } ( v , w ) = g ( v , I _ { i } w ) , \\quad g ( v , w ) = - \\Omega _ { i } ( v , I _ { i } w ) .",
+      "native_glyph_agreement_before_reconciliation": 0.9231,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_010",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            151.03899999999987,
+            320.92761574843746,
+            444.2365479799998,
+            335.8997065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "I 2 i = (b-1 j ◦ bk) ◦ (b-1 j ◦ bk) = -(b-1 j ◦ bk) ◦ (b-1 k ◦ bj) = - IdV .",
+      "raw_model_latex": "I _ { i } ^ { 2 } = ( b _ { j } ^ { - 1 } \\circ b _ { k } ) \\circ ( b _ { j } ^ { - 1 } \\circ b _ { k } ) = - ( b _ { j } ^ { - 1 } \\circ b _ { k } ) \\circ ( b _ { k } ^ { - 1 } \\circ b _ { j } ) = - I d _ { V } \\, .",
+      "native_glyph_agreement_before_reconciliation": 0.78,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_011",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            168.74799999999976,
+            356.41361574843734,
+            426.52754797999967,
+            371.3857065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Ii ◦ Ij = b-1 j ◦ bk ◦ b-1 k ◦ bi = b-1 j ◦ bi = -b-1 i ◦ bj = Ik.",
+      "raw_model_latex": "I _ { i } \\circ I _ { j } = b _ { j } ^ { - 1 } \\circ b _ { k } \\circ b _ { k } ^ { - 1 } \\circ b _ { i } = b _ { j } ^ { - 1 } \\circ b _ { i } = - b _ { i } ^ { - 1 } \\circ b _ { j } = I _ { k } .",
+      "native_glyph_agreement_before_reconciliation": 0.7619,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_012",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            164.24900000000002,
+            424.9896157484374,
+            431.02654798,
+            439.9617065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Gi = -bi ◦ b-1 j ◦ bk = bj ◦ b-1 i ◦ bk = -bj ◦ b-1 k ◦ bi = Gj.",
+      "raw_model_latex": "G _ { i } = - b _ { i } \\circ b _ { j } ^ { - 1 } \\circ b _ { k } = b _ { j } \\circ b _ { i } ^ { - 1 } \\circ b _ { k } = - b _ { j } \\circ b _ { k } ^ { - 1 } \\circ b _ { i } = G _ { j } .",
+      "native_glyph_agreement_before_reconciliation": 0.7805,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_013",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            226.656,
+            493.5806447484375,
+            368.61954798,
+            504.3967065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "bi ◦ Ij = bk, bi ◦ Ik = -bj.",
+      "raw_model_latex": "b _ { i } \\circ I _ { j } = b _ { k } , \\quad b _ { i } \\circ I _ { k } = - b _ { j } .",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_014",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            190.798,
+            546.3376447484376,
+            404.47451550999995,
+            557.0117065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "g(v, w) = -Ωi(v, Iiw) = Ωi(Iiw, v) = g(w, v),",
+      "raw_model_latex": "g ( v , w ) = - \\Omega _ { i } ( v , I _ { i } w ) = \\Omega _ { i } ( I _ { i } w , v ) = g ( w , v ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_015",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            213.323,
+            592.0816157484375,
+            381.9478433,
+            606.2957065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "g(v, Iiw) = -Ωi(v, I 2 i w) = Ωi(v, w),",
+      "raw_model_latex": "g ( v , I _ { i } w ) = - \\Omega _ { i } ( v , I _ { i } ^ { 2 } w ) = \\Omega _ { i } ( v , w ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.96,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_016",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            177.42899999999997,
+            630.0326157484375,
+            515.9060979799999,
+            659.9300146484376
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "g(Iiv, Iiw) = Ωi(I 2 i v, Iiw) = -Ωi(v, Iiw) = g(v, w). □",
+      "raw_model_latex": "g ( I _ { i } v , I _ { i } w ) = \\Omega _ { i } ( I _ { i } ^ { 2 } v , I _ { i } w ) = - \\Omega _ { i } ( v , I _ { i } w ) = g ( v , w ) .",
+      "native_glyph_agreement_before_reconciliation": 0.961,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_017",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            254.351,
+            132.71261574843743,
+            340.21405932,
+            146.92670656515213
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Ii = -(Ω♭j)-1 ◦ Ω♭k",
+      "raw_model_latex": "I _ { i } = - ( \\Omega _ { j } ^ { \\flat } ) ^ { - 1 } \\circ \\Omega _ { k } ^ { \\flat }",
+      "native_glyph_agreement_before_reconciliation": 0.8,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_018",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            188.512,
+            169.06651064843754,
+            406.7586481899999,
+            180.92970656515217
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "gp(v, w) = -(Ωi)p (v, (Ii)pw), v, w ∈ TpM,",
+      "raw_model_latex": "g _ { p } ( v , w ) = - ( \\Omega _ { i } ) _ { p } ( v , ( I _ { i } ) _ { p } w ) , \\quad v , w \\in T _ { p } M ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_019",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            78.09400000000001,
+            285.8736447484375,
+            350.62411891,
+            296.5487065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.5) ker Ai ⊕ ker Bi = T M.",
+      "raw_model_latex": "\\ker A _ { i } \\oplus \\ker B _ { i } = T M .",
+      "native_glyph_agreement_before_reconciliation": 0.6207,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_020",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            78.09400000000002,
+            322.6856447484374,
+            364.5719257599999,
+            333.4127065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.6) LRAi = 2Ai, LRBi = 0.",
+      "raw_model_latex": "\\mathcal { L } _ { R } A _ { i } = 2 A _ { i } , \\quad \\mathcal { L } _ { R } B _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.8571,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_021",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            78.094,
+            373.1576447484375,
+            350.96954898999996,
+            383.9727065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.7) LRIi = 2(IiΠk - ΠjIi)",
+      "raw_model_latex": "\\mathcal { L } _ { R } I _ { i } = 2 ( I _ { i } \\Pi _ { k } - \\Pi _ { j } I _ { i } )",
+      "native_glyph_agreement_before_reconciliation": 0.8718,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_022",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            213.796,
+            533.6906157484375,
+            381.47504040000007,
+            546.8437065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "P = (Πi)p = (Ω♭ )-1 ◦ A♭ : V -→ V.",
+      "raw_model_latex": "P = ( \\Pi _ { i } ) _ { p } = ( \\Omega ^ { \\flat } ) ^ { - 1 } \\circ A ^ { \\flat } \\colon V \\longrightarrow V .",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_023",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            136.42000000000002,
+            583.6666447484375,
+            458.86083504000004,
+            594.3927065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Ω(P v, w) = A(v, w) = A(vB, w) = A(vB, w) + B(vB, w) = Ω(vB, w),",
+      "raw_model_latex": "\\Omega ( P v , w ) = A ( v , w ) = A ( v _ { B } , w ) = A ( v _ { B } , w ) + B ( v _ { B } , w ) = \\Omega ( v _ { B } , w ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_024",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            188.73499999999999,
+            644.9246157484375,
+            406.54416793999997,
+            657.0373800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "P 2 = P, ker P = ker A, im P = ker B.",
+      "raw_model_latex": "P ^ { 2 } = P , \\quad \\ker P = \\ker A , \\quad \\text {im } P = \\ker B .",
+      "native_glyph_agreement_before_reconciliation": 0.7429,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_025",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            180.623,
+            694.6886157484375,
+            414.65254797999995,
+            708.9027065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Π 2i = Πi, ker Πi = ker Ai, im Πi = ker Bi.",
+      "raw_model_latex": "\\Pi _ { i } ^ { 2 } = \\Pi _ { i } , \\quad \\ker \\Pi _ { i } = \\ker A _ { i } , \\quad \\text {im } \\Pi _ { i } = \\ker B _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.766,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_026",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            153.14100000000005,
+            748.1406157484374,
+            442.1355479800001,
+            762.3547065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LRIi = 2(Ω♭j)-1A♭j(Ω♭j)-1 Ω♭k - 2(Ω♭j)-1A♭k = -2ΠjIi + 2IiΠk,",
+      "raw_model_latex": "\\mathcal { L } _ { R } I _ { i } = 2 ( \\Omega _ { j } ^ { \\flat } ) ^ { - 1 } A _ { j } ^ { \\flat } ( \\Omega _ { j } ^ { \\flat } ) ^ { - 1 } \\Omega _ { k } ^ { \\flat } - 2 ( \\Omega _ { j } ^ { \\flat } ) ^ { - 1 } A _ { k } ^ { \\flat } = - 2 \\Pi _ { j } I _ { i } + 2 I _ { i } \\Pi _ { k } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8824,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_027",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            167.921,
+            190.6396447484375,
+            427.35454798,
+            201.31370656515207
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "V := TpM, E := Ep, F := Fp, ωi := (Ωi)p.",
+      "raw_model_latex": "V \\colon = T _ { p } M , \\quad E \\colon = \\mathcal { E } _ { p } , \\quad F \\colon = \\mathcal { F } _ { p } , \\quad \\omega _ { i } \\colon = ( \\Omega _ { i } ) _ { p } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_028",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            206.053,
+            304.04443634843756,
+            389.22309697000003,
+            317.2027065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "V ∗ -→ E∗ ⊕ F ∗ , λ ↦-→ (λ|E, λ|F ).",
+      "raw_model_latex": "V ^ { * } \\longrightarrow E ^ { * } \\oplus F ^ { * } , \\quad \\lambda \\longmapsto ( \\lambda | _ { E } , \\lambda | _ { F } ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8293,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_029",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            172.21699999999998,
+            353.96943634843745,
+            423.05854798000007,
+            368.1357065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "bEi := (ωE i )♭ : E -→ E∗ , bFi := (ωF i )♭ : F -→ F ∗ .",
+      "raw_model_latex": "b _ { i } ^ { E } \\colon = ( \\omega _ { i } ^ { E } ) ^ { \\flat } \\colon E \\longrightarrow E ^ { * } , \\quad b _ { i } ^ { F } \\colon = ( \\omega _ { i } ^ { F } ) ^ { \\flat } \\colon F \\longrightarrow F ^ { * } .",
+      "native_glyph_agreement_before_reconciliation": 0.7941,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_030",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            176.4620000000001,
+            390.40851064843747,
+            418.8135479800001,
+            419.1827065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ω♭ i = (bEi 0 0 bFi ) , (ω♭ i )-1 = ((bEi )-1 0 0 (bFi )-1 ) .",
+      "raw_model_latex": "\\omega _ { i } ^ { \\flat } = \\begin{pmatrix} b _ { i } ^ { E } & 0 \\\\ 0 & b _ { i } ^ { F } \\end{pmatrix} , \\quad ( \\omega _ { i } ^ { \\flat } ) ^ { - 1 } = \\begin{pmatrix} ( b _ { i } ^ { E } ) ^ { - 1 } & 0 \\\\ 0 & ( b _ { i } ^ { F } ) ^ { - 1 } \\end{pmatrix} .",
+      "native_glyph_agreement_before_reconciliation": 0.7949,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_031",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            78.09400000000012,
+            443.6205106484375,
+            431.16454798000007,
+            472.6617065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(2.8) (Ii)p = -(ω♭ j)-1 ◦ ω♭k = (-(bEj )-1 ◦ bEk 0 0 -(bFj )-1 ◦ bFk ) .",
+      "raw_model_latex": "( I _ { i } ) _ { p } = - ( \\omega _ { j } ^ { \\flat } ) ^ { - 1 } \\circ \\omega _ { k } ^ { \\flat } = \\begin{pmatrix} - ( b _ { j } ^ { E } ) ^ { - 1 } \\circ b _ { k } ^ { E } & 0 \\\\ 0 & - ( b _ { j } ^ { F } ) ^ { - 1 } \\circ b _ { k } ^ { F } \\end{pmatrix} .",
+      "native_glyph_agreement_before_reconciliation": 0.7475,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_032",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            216.11599999999999,
+            519.9136447484376,
+            379.16091635,
+            530.6407065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(Ii)p(Π)pv = (Ii)pvE = (Π)p(Ii)pv.",
+      "raw_model_latex": "( I _ { i } ) _ { p } ( \\Pi ) _ { p } v = ( I _ { i } ) _ { p } v _ { E } = ( \\Pi ) _ { p } ( I _ { i } ) _ { p } v .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_033",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            220.924,
+            603.5074363484375,
+            374.35154797999996,
+            617.6747065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "I E i := (Ii)p|E, I F i := (Ii)p|F .",
+      "raw_model_latex": "I _ { i } ^ { E } \\colon = ( I _ { i } ) _ { p } | _ { E } , \\quad I _ { i } ^ { F } \\colon = ( I _ { i } ) _ { p } | _ { F } .",
+      "native_glyph_agreement_before_reconciliation": 0.92,
+      "glyph_corrections": [
+        {
+          "before": "",
+          "after": "F",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "",
+          "after": "E",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_034",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            199.361,
+            666.0294363484375,
+            395.91072745,
+            680.1957065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "-ωE i (v, I E i w) = gp(v, w) for v, w ∈ E,",
+      "raw_model_latex": "- \\omega _ { i } ^ { E } ( v , I _ { i } ^ { E } w ) = g _ { p } ( v , w ) \\quad \\text {for } v , w \\in E ,",
+      "native_glyph_agreement_before_reconciliation": 0.92,
+      "glyph_corrections": [
+        {
+          "before": "",
+          "after": "E",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "",
+          "after": "E",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_035",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            200.16000000000003,
+            697.8214363484375,
+            395.1209081400001,
+            711.9877065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "-ωF i (v, I F i w) = gp(v, w) for v, w ∈ F.",
+      "raw_model_latex": "- \\omega _ { i } ^ { F } ( v , I _ { i } ^ { F } w ) = g _ { p } ( v , w ) \\quad \\text {for } v , w \\in F .",
+      "native_glyph_agreement_before_reconciliation": 0.9231,
+      "glyph_corrections": [
+        {
+          "before": "",
+          "after": "F",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "",
+          "after": "F",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_036",
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            141.934,
+            125.20364474843757,
+            453.34392575999993,
+            135.93070656515215
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LY Ai = d(ιY Ai) + ιY dAi = 0, LXBi = d(ιXBi) + ιXdBi = 0.",
+      "raw_model_latex": "\\mathcal { L } _ { Y } A _ { i } = d ( \\iota _ { Y } A _ { i } ) + \\iota _ { Y } d A _ { i } = 0 , \\quad \\mathcal { L } _ { X } B _ { i } = d ( \\iota _ { X } B _ { i } ) + \\iota _ { X } d B _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_037",
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            78.09400000000001,
+            334.95961574843756,
+            395.01892576,
+            347.07238004843754
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(3.1) ωp ∧ ηq ̸= 0, ωp+1 = 0, ηq+1 = 0.",
+      "raw_model_latex": "\\omega ^ { p } \\wedge \\eta ^ { q } \\neq 0 , \\quad \\omega ^ { p + 1 } = 0 , \\quad \\eta ^ { q + 1 } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.8444,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_038",
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            249.46100000000004,
+            372.4076447484375,
+            345.80908029000005,
+            382.0403800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "T M = ker η ⊕ ker ω.",
+      "raw_model_latex": "T M = \\ker \\eta \\oplus \\ker \\omega .",
+      "native_glyph_agreement_before_reconciliation": 0.7,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_039",
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            78.09400000000001,
+            418.0105106484375,
+            378.68692576000007,
+            445.24783535189573
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(3.2) (ω + η)p+q = (p + q p )ωp ∧ ηq ̸= 0.",
+      "raw_model_latex": "( \\omega + \\eta ) ^ { p + q } = \\begin{pmatrix} p + q \\\\ p \\end{pmatrix} \\omega ^ { p } \\wedge \\eta ^ { q } \\neq 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.8163,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_040",
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            78.094,
+            527.8596157484375,
+            411.18074063,
+            542.0747065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(3.3) Ii = -(Ω♭j)-1 ◦ Ω♭k, g(X, Y ) = -Ωi(X, IiY ),",
+      "raw_model_latex": "I _ { i } = - ( \\Omega _ { j } ^ { \\flat } ) ^ { - 1 } \\circ \\Omega _ { k } ^ { \\flat } , \\quad g ( X , Y ) = - \\Omega _ { i } ( X , I _ { i } Y ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.8308,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_041",
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            78.09400000000001,
+            755.0036447484375,
+            445.88674683000005,
+            765.7022140484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(3.4) ker η1 = ker η2 = ker η3 = E, ker ω1 = ker ω2 = ker ω3 = F.",
+      "raw_model_latex": "\\ker \\eta _ { 1 } = \\ker \\eta _ { 2 } = \\ker \\eta _ { 3 } = \\mathcal { E } , \\quad \\ker \\omega _ { 1 } = \\ker \\omega _ { 2 } = \\ker \\omega _ { 3 } = \\mathcal { F } .",
+      "native_glyph_agreement_before_reconciliation": 0.6462,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_042",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            179.53500000000005,
+            115.80164474843741,
+            415.74428774999996,
+            125.43438004843733
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "TM = E ⊕F, rank E = 4l, rank F = 4m.",
+      "raw_model_latex": "T M = \\mathcal { E } \\oplus \\mathcal { F } , \\quad r a n k \\, \\mathcal { E } = 4 l , \\quad r a n k \\, \\mathcal { F } = 4 m .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_043",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            78.09400000000001,
+            162.54309934843752,
+            370.62254899,
+            176.36470656515212
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(3.5) (M, g) ∼= (P 4l , gP ) × (Q4m, gQ)",
+      "raw_model_latex": "( M , g ) \\cong ( P ^ { 4 l } , g _ { P } ) \\times ( Q ^ { 4 m } , g _ { Q } )",
+      "native_glyph_agreement_before_reconciliation": 0.8261,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_044",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            246.47199999999992,
+            264.0236447484375,
+            348.8045479799999,
+            274.6977065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "T M = ker ηi ⊕ ker ωi.",
+      "raw_model_latex": "T M = \\ker \\eta _ { i } \\oplus \\ker \\omega _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.75,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_045",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            78.09399999999988,
+            324.12661574843753,
+            412.5275479799998,
+            338.3407065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(3.6) Π 2i = Πi, im Πi = ker ηi, ker Πi = ker ωi.",
+      "raw_model_latex": "\\Pi _ { i } ^ { 2 } = \\Pi _ { i } , \\quad \\text {im } \\Pi _ { i } = \\ker \\eta _ { i } , \\quad \\text {ker } \\Pi _ { i } = \\ker \\omega _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.7636,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_046",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            175.921,
+            389.1886447484375,
+            419.35454798,
+            399.8872140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "E = ker ηi, F = ker ωi, Π = Π1 = Π2 = Π3.",
+      "raw_model_latex": "\\mathcal { E } = \\ker \\eta _ { i } , \\quad \\mathcal { F } = \\ker \\omega _ { i } , \\quad \\Pi = \\Pi _ { 1 } = \\Pi _ { 2 } = \\Pi _ { 3 } .",
+      "native_glyph_agreement_before_reconciliation": 0.8636,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_047",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            209.68,
+            425.8676447484375,
+            385.5936921699999,
+            436.5427065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "E ⊥g F, IiΠ = ΠIi, ∇Π = 0,",
+      "raw_model_latex": "\\mathcal { E } \\perp _ { g } \\mathcal { F } , \\quad I _ { i } \\Pi = \\Pi I _ { i } , \\quad \\nabla \\Pi = 0 ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_048",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            151.205,
+            488.4506447484375,
+            444.06973596999995,
+            499.1247065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "2pi = dim M - rank F = 4l, 2qi = dim M - rank E = 4m.",
+      "raw_model_latex": "2 p _ { i } = \\dim M - r a n k \\, \\mathcal { F } = 4 l , \\quad 2 q _ { i } = \\dim M - r a n k \\, \\mathcal { E } = 4 m .",
+      "native_glyph_agreement_before_reconciliation": 0.9062,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_049",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            224.65299999999996,
+            522.8460993484374,
+            370.6225489899999,
+            536.6677065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(M, g) ∼= (P 4l , gP ) × (Q4m, gQ)",
+      "raw_model_latex": "( M , g ) \\cong ( P ^ { 4 l } , g _ { P } ) \\times ( Q ^ { 4 m } , g _ { Q } )",
+      "native_glyph_agreement_before_reconciliation": 0.9268,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_050",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            202.139,
+            589.7074363484376,
+            393.13585957999993,
+            605.0857065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ω2l i ∧ η2m i = pr∗P ((ΩPi ) 2l ) ∧ pr∗Q((ΩQi ) 2m)",
+      "raw_model_latex": "\\omega _ { i } ^ { 2 l } \\wedge \\eta _ { i } ^ { 2 m } = p r _ { P } ^ { * } \\left ( ( \\Omega _ { i } ^ { P } ) ^ { 2 l } \\right ) \\wedge p r _ { Q } ^ { * } \\left ( ( \\Omega _ { i } ^ { Q } ) ^ { 2 m } \\right )",
+      "native_glyph_agreement_before_reconciliation": 0.8378,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_051",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            78.094,
+            189.91461574843743,
+            371.84754798000006,
+            203.0677065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(3.7) ωi = e0 ∧ ei , ηi = -ej ∧ ek .",
+      "raw_model_latex": "\\omega _ { i } = e ^ { 0 } \\wedge e ^ { i } , \\quad \\eta _ { i } = - e ^ { j } \\wedge e ^ { k } .",
+      "native_glyph_agreement_before_reconciliation": 0.878,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_052",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            164.26,
+            259.3236447484376,
+            431.0165479799998,
+            270.13870656515223
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Iie0 = -ei, Iiei = e0, Iiej = ek, Iiek = -ej.",
+      "raw_model_latex": "I _ { i } e _ { 0 } = - e _ { i } , \\quad I _ { i } e _ { i } = e _ { 0 } , \\quad I _ { i } e _ { j } = e _ { k } , \\quad I _ { i } e _ { k } = - e _ { j } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_053",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            78.09400000000001,
+            386.8246157484375,
+            419.96292576,
+            398.9373800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.1) α ∧ (dα)p ∧ ωq ̸= 0, (dα)p+1 = 0, ωq+1 = 0.",
+      "raw_model_latex": "\\alpha \\wedge ( d \\alpha ) ^ { p } \\wedge \\omega ^ { q } \\neq 0 , \\quad ( d \\alpha ) ^ { p + 1 } = 0 , \\quad \\omega ^ { q + 1 } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.8852,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_054",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            78.09399999999997,
+            484.7786447484375,
+            390.68154798,
+            495.4537065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.2) ker A = C(α), ker B = ker ω ⊕ R∂r.",
+      "raw_model_latex": "\\ker A = \\mathcal { C } ( \\alpha ) , \\quad \\ker B = \\ker \\omega \\oplus \\mathbb { R } \\partial _ { r } .",
+      "native_glyph_agreement_before_reconciliation": 0.6667,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_055",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            78.094,
+            576.9936157484375,
+            349.1619222000001,
+            603.4233800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.3) A = r dr ∧ α + r2 2 dα.",
+      "raw_model_latex": "A = r \\, d r \\wedge \\alpha + \\frac { r ^ { 2 } } { 2 } \\, d \\alpha .",
+      "native_glyph_agreement_before_reconciliation": 0.8485,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_056",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            78.09400000000005,
+            644.8236157484374,
+            452.3429222000001,
+            671.2533800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ιv+a∂r A = r ιv+a∂r (dr ∧ α) + r2 2 ιvdα = ra α - rα(v) dr + r2 2 ιvdα. (4.4)",
+      "raw_model_latex": "\\iota _ { v + a \\partial _ { r } } A = r \\, \\iota _ { v + a \\partial _ { r } } ( d r \\wedge \\alpha ) + \\frac { r ^ { 2 } } { 2 } \\iota _ { v } d \\alpha = r a \\, \\alpha - r \\alpha ( v ) \\, d r + \\frac { r ^ { 2 } } { 2 } \\iota _ { v } d \\alpha .",
+      "native_glyph_agreement_before_reconciliation": 0.9524,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_057",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            177.02499999999992,
+            738.2066157484375,
+            418.24793643000004,
+            764.6363800484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "0 = (ιv+a∂r A)(Zx) = ra α(Zx) + r2 2 dα(v, Zx) = ra,",
+      "raw_model_latex": "0 = ( \\iota _ { v + a \\partial _ { r } } A ) ( Z _ { x } ) = r a \\, \\alpha ( Z _ { x } ) + \\frac { r ^ { 2 } } { 2 } d \\alpha ( v , Z _ { x } ) = r a ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_058",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            78.09400000000005,
+            126.74364474843753,
+            329.6600278200001,
+            136.37638004843745
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.5) ker A = C(α),",
+      "raw_model_latex": "\\ker A = \\mathcal { C } ( \\alpha ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.6,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_059",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            78.09400000000001,
+            203.06164474843752,
+            346.60254798,
+            213.7357065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.6) ker B = ker ω ⊕ R∂r.",
+      "raw_model_latex": "\\ker B = \\ker \\omega \\oplus \\mathbb { R } \\partial _ { r } .",
+      "native_glyph_agreement_before_reconciliation": 0.5926,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_060",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            79.36999999999995,
+            276.5136157484375,
+            516.10554798,
+            306.1203800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Ap+1 = (r dr ∧ α + r2 2 dα)p+1 = (p + 1) r dr ∧ α ∧ ( r2 2 dα)p = (p + 1)r2p+1 2p dr ∧ α ∧ (dα)p .",
+      "raw_model_latex": "A ^ { p + 1 } = \\left ( r \\, d r \\wedge \\alpha + \\frac { r ^ { 2 } } { 2 } d \\alpha \\right ) ^ { p + 1 } = ( p + 1 ) \\, r \\, d r \\wedge \\alpha \\wedge \\left ( \\frac { r ^ { 2 } } { 2 } d \\alpha \\right ) ^ { p } = \\frac { ( p + 1 ) r ^ { 2 p + 1 } } { 2 ^ { p } } \\, d r \\wedge \\alpha \\wedge ( d \\alpha ) ^ { p } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_061",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            209.38,
+            374.67864474843753,
+            385.89238881,
+            385.3537065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "α(u) = 0, ιudα = 0, ιuω = 0.",
+      "raw_model_latex": "\\alpha ( u ) = 0 , \\quad \\iota _ { u } d \\alpha = 0 , \\quad \\iota _ { u } \\omega = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_062",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            110.11200000000001,
+            425.18364474843753,
+            485.1603599899999,
+            435.5115746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dim(ker A) = dim ̂ M - rank A = 2q, dim(ker B) = dim ̂ M - rank B = 2p + 2.",
+      "raw_model_latex": "\\dim ( \\ker A ) = \\dim M - \\text {rank} \\, A = 2 q , \\quad \\dim ( \\ker B ) = \\dim M - \\text {rank} \\, B = 2 p + 2 .",
+      "native_glyph_agreement_before_reconciliation": 0.775,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_063",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            108.37099999999998,
+            502.24851064843745,
+            486.90454797999996,
+            529.5193800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(A + B)n = ( n p + 1 )Ap+1 ∧ Bq = (p + q + 1 p + 1 ) (p + 1)r2p+1 2p dr ∧ α ∧ (dα)p ∧ ωq .",
+      "raw_model_latex": "( A + B ) ^ { n } = \\begin{pmatrix} n \\\\ p + 1 \\end{pmatrix} A ^ { p + 1 } \\wedge B ^ { q } = \\begin{pmatrix} p + q + 1 \\\\ p + 1 \\end{pmatrix} \\frac { ( p + 1 ) r ^ { 2 p + 1 } } { 2 ^ { p } } \\, d r \\wedge \\alpha \\wedge ( d \\alpha ) ^ { p } \\wedge \\omega ^ { q } .",
+      "native_glyph_agreement_before_reconciliation": 0.9636,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_064",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            180.796,
+            609.3845106484375,
+            414.48533444999975,
+            636.6553800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ωi := d( r2 2 π∗αi) , ̂ ηi := π∗ωi, i = 1, 2, 3,",
+      "raw_model_latex": "\\widehat { \\omega } _ { i } \\colon = d \\left ( \\frac { r ^ { 2 } } { 2 } \\pi ^ { * } \\alpha _ { i } \\right ) , \\quad \\widehat { \\eta } _ { i } \\colon = \\pi ^ { * } \\omega _ { i } , \\quad i = 1 , 2 , 3 ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_065",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            78.09400000000001,
+            705.4265106484376,
+            414.6498773699999,
+            732.6973800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.8) ̂Ωi = ̂ωi + ̂ ηi = d( r2 2 π∗αi) + π∗ωi, i = 1, 2, 3",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } = \\widehat { \\omega } _ { i } + \\widehat { \\eta } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\pi ^ { * } \\alpha _ { i } \\right ) + \\pi ^ { * } \\omega _ { i } , \\quad i = 1 , 2 , 3",
+      "native_glyph_agreement_before_reconciliation": 0.9206,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_066",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            78.09400000000001,
+            112.80664474843752,
+            330.25559982,
+            125.8935746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.9) ̂ g(R, ·) = r dr.",
+      "raw_model_latex": "\\hat { g } ( \\hat { R } , \\cdot ) = r \\, d r .",
+      "native_glyph_agreement_before_reconciliation": 0.8,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_067",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            78.09400000000001,
+            241.14461574843745,
+            376.20254797999996,
+            255.35870656515215
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.10) I 2 i = - Id, IiIj = Ik = -IjIi,",
+      "raw_model_latex": "I _ { i } ^ { 2 } = - \\text {Id} , \\quad I _ { i } I _ { j } = I _ { k } = - I _ { j } I _ { i } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8261,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_068",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            78.09399999999995,
+            279.7006447484375,
+            349.74839544999986,
+            292.7875746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.11) ̂ g(IiU, IiV ) = ̂ g(U, V ).",
+      "raw_model_latex": "\\hat { g } ( I _ { i } U , I _ { i } V ) = \\hat { g } ( U , V ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8421,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_069",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            78.09400000000001,
+            378.60364474843755,
+            445.93410864000003,
+            389.3022140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.12) C(α1) = C(α2) = C(α3) = F, ker ω1 = ker ω2 = ker ω3 = E.",
+      "raw_model_latex": "\\mathcal { C } ( \\alpha _ { 1 } ) = \\mathcal { C } ( \\alpha _ { 2 } ) = \\mathcal { C } ( \\alpha _ { 3 } ) = \\mathcal { F } , \\quad \\ker \\omega _ { 1 } = \\ker \\omega _ { 2 } = \\ker \\omega _ { 3 } = \\mathcal { E } .",
+      "native_glyph_agreement_before_reconciliation": 0.8,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_070",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            173.54400000000004,
+            414.68064474843754,
+            421.73147955,
+            424.3133800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "T M = E ⊕ F, dim E = 4l + 3, dim F = 4m.",
+      "raw_model_latex": "T M = \\mathcal { E } \\oplus \\mathcal { F } , \\quad \\dim \\mathcal { E } = 4 l + 3 , \\quad \\dim \\mathcal { F } = 4 m .",
+      "native_glyph_agreement_before_reconciliation": 0.85,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_071",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            188.29599999999994,
+            495.49651064843755,
+            406.9795479799999,
+            522.7673800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ωi = d( r2 2 αi) , ̂ ηi = ωi, ̂Ωi = ̂ωi + ̂ ηi.",
+      "raw_model_latex": "\\widehat { \\omega } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) , \\quad \\widehat { \\eta } _ { i } = \\omega _ { i } , \\quad \\widehat { \\Omega } _ { i } = \\widehat { \\omega } _ { i } + \\widehat { \\eta } _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_072",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            78.094,
+            564.5326447484375,
+            445.68954797999993,
+            577.6185746484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.13) (ker ̂ωi)(x,r) = C(αi)x ⊕ {0}, (ker ̂ ηi)(x,r) = (ker ωi)x ⊕ R∂r.",
+      "raw_model_latex": "( \\ker \\widehat { \\omega } _ { i } ) _ { ( x , r ) } = \\mathcal { C } ( \\alpha _ { i } ) _ { x } \\oplus \\{ 0 \\} , \\quad ( \\ker \\widehat { \\eta } _ { i } ) _ { ( x , r ) } = ( \\ker \\omega _ { i } ) _ { x } \\oplus \\mathbb { R } \\partial _ { r } .",
+      "native_glyph_agreement_before_reconciliation": 0.8276,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_073",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            188.395,
+            624.1945106484375,
+            406.8839257599998,
+            651.4653800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LR ̂ωi = d(LR ( r2 2 αi)) = 2̂ωi, LR ̂ ηi = 0.",
+      "raw_model_latex": "\\mathcal { L } _ { R } \\widehat { \\omega } _ { i } = d \\left ( \\mathcal { L } _ { R } \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) \\right ) = 2 \\widehat { \\omega } _ { i } , \\quad \\mathcal { L } _ { R } \\widehat { \\eta } _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_074",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            136.25099999999978,
+            676.4606157484375,
+            459.0255479799997,
+            692.0265746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LRIi = 0 (i = 1, 2, 3) ⇐⇒ ̂Π1 = ̂Π2 = ̂Π3, ̂Πi := (̂Ω♭i)-1 ◦ ̂ω♭ i .",
+      "raw_model_latex": "\\mathcal { L } _ { R } I _ { i } = 0 \\quad ( i = 1 , 2 , 3 ) \\quad \\Longleftrightarrow \\quad \\Pi _ { 1 } = \\Pi _ { 2 } = \\Pi _ { 3 } , \\quad \\tilde { \\Pi } _ { i } \\colon = ( \\tilde { \\Omega } _ { i } ^ { \\flat } ) ^ { - 1 } \\circ \\widehat { \\omega } _ { i } ^ { \\flat } .",
+      "native_glyph_agreement_before_reconciliation": 0.8831,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_075",
+      "locations": [
+        {
+          "page": 10,
+          "bbox": [
+            185.03900000000002,
+            752.5724363484375,
+            410.2329190500002,
+            768.0895746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ E = ker ̂ ηi = π∗E ⊕ R∂r, ̂ F = ker ̂ωi = π∗F,",
+      "raw_model_latex": "\\hat { \\mathcal { E } } = \\ker \\widehat { \\eta } _ { i } = \\pi ^ { * } \\mathcal { E } \\oplus \\mathbb { R } \\partial _ { r } , \\quad \\hat { \\mathcal { F } } = \\ker \\widehat { \\omega } _ { i } = \\pi ^ { * } \\mathcal { F } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8696,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_076",
+      "locations": [
+        {
+          "page": 11,
+          "bbox": [
+            126.27600000000001,
+            129.29864474843748,
+            468.99954798,
+            142.38457464843748
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "rank ̂ E = dim ̂ M - rank ̂ ηi = 2pi + 2, rank ̂ F = dim ̂ M - rank ̂ωi = 2qi.",
+      "raw_model_latex": "\\text {rank} \\, \\mathcal { E } = \\dim M - \\text {rank} \\, \\widehat { \\eta } _ { i } = 2 p _ { i } + 2 , \\quad \\text {rank} \\, \\mathcal { F } = \\dim M - \\text {rank} \\, \\widehat { \\omega } _ { i } = 2 q _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.9286,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_077",
+      "locations": [
+        {
+          "page": 11,
+          "bbox": [
+            198.18099999999995,
+            235.44064474843753,
+            397.10020455,
+            246.7232140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ι[X,Y ]dα1 = LX(ιY dα1) - ιY (LXdα1) = 0.",
+      "raw_model_latex": "\\iota _ { [ X , Y ] } d \\alpha _ { 1 } = \\mathcal { L } _ { X } ( \\iota _ { Y } d \\alpha _ { 1 } ) - \\iota _ { Y } ( \\mathcal { L } _ { X } d \\alpha _ { 1 } ) = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_078",
+      "locations": [
+        {
+          "page": 11,
+          "bbox": [
+            178.06400000000002,
+            297.6560993484376,
+            417.21166285,
+            311.4777065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "U ∼= P 4l+3 × N 4m, E|U = T P, F|U = T N.",
+      "raw_model_latex": "U \\cong P ^ { 4 l + 3 } \\times N ^ { 4 m } , \\quad \\mathcal { E } | _ { U } = T P , \\quad \\mathcal { F } | _ { U } = T N .",
+      "native_glyph_agreement_before_reconciliation": 0.9388,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_079",
+      "locations": [
+        {
+          "page": 11,
+          "bbox": [
+            224.227,
+            530.4336447484376,
+            371.0485479799999,
+            543.5195746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g = ̂ gP + gN , Ii = Ji ⊕ Ki.",
+      "raw_model_latex": "\\widehat { g } = \\widehat { g } _ { P } + g _ { N } , \\quad I _ { i } = J _ { i } \\oplus K _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_080",
+      "locations": [
+        {
+          "page": 11,
+          "bbox": [
+            180.12,
+            580.8034363484375,
+            415.15554798,
+            594.9697065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ba := (ΩPa )♭ : T P+ -→ T ∗P+, ba(X) = ιXΩPa .",
+      "raw_model_latex": "b _ { a } \\colon = ( \\Omega _ { a } ^ { P } ) ^ { \\flat } \\colon T P _ { + } \\longrightarrow T ^ { * } P _ { + } , \\quad b _ { a } ( X ) = \\iota _ { X } \\Omega _ { a } ^ { P } .",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_081",
+      "locations": [
+        {
+          "page": 11,
+          "bbox": [
+            140.513,
+            645.6104363484375,
+            454.76677004,
+            713.7437065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "((LRba)(X))(Y ) = R(ΩPa (X, Y )) - ΩPa (X, [R, Y ]) - ΩPa ([R, X], Y ) = (LRΩPa )(X, Y ) = 2ΩPa (X, Y ) = (2ba(X))(Y ).",
+      "raw_model_latex": "( ( \\mathcal { L } _ { R } b _ { a } ) ( X ) ) ( Y ) & = R ( \\Omega _ { a } ^ { P } ( X , Y ) ) - \\Omega _ { a } ^ { P } ( X , [ R , Y ] ) - \\Omega _ { a } ^ { P } ( [ R , X ] , Y ) \\\\ & = ( \\mathcal { L } _ { R } \\Omega _ { a } ^ { P } ) ( X , Y ) \\\\ & = 2 \\Omega _ { a } ^ { P } ( X , Y ) \\\\ & = ( 2 b _ { a } ( X ) ) ( Y ) .",
+      "native_glyph_agreement_before_reconciliation": 0.9383,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_082",
+      "locations": [
+        {
+          "page": 11,
+          "bbox": [
+            202.98499999999993,
+            752.5246157484374,
+            392.290375,
+            766.7387065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(LR(b-1 a ))(λ) = [R, b-1 a (λ)] - b-1 a (LRλ).",
+      "raw_model_latex": "( \\mathcal { L } _ { R } ( b _ { a } ^ { - 1 } ) ) ( \\lambda ) = [ R , b _ { a } ^ { - 1 } ( \\lambda ) ] - b _ { a } ^ { - 1 } ( \\mathcal { L } _ { R } \\lambda ) .",
+      "native_glyph_agreement_before_reconciliation": 0.9143,
+      "glyph_corrections": [
+        {
+          "before": "",
+          "after": "a",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "",
+          "after": "a",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "",
+          "after": "a",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_083",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            183.48500000000004,
+            99.36961574843735,
+            411.79109696999996,
+            113.58370656515206
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "0 = LR(b-1 a ◦ ba ) = LR(b-1 a ) ◦ ba + b-1 a ◦ (LRba).",
+      "raw_model_latex": "0 = \\mathcal { L } _ { R } ( b _ { a } ^ { - 1 } \\circ b _ { a } ) = \\mathcal { L } _ { R } ( b _ { a } ^ { - 1 } ) \\circ b _ { a } + b _ { a } ^ { - 1 } \\circ ( \\mathcal { L } _ { R } b _ { a } ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8421,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_084",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            150.65900000000005,
+            151.52061574843742,
+            444.61654798,
+            165.73470656515212
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LR(b-1 a ) = -b-1 a ◦ (LRba) ◦ b-1 a = -b-1 a ◦ (2ba) ◦ b-1 a = -2b-1 a .",
+      "raw_model_latex": "\\mathcal { L } _ { R } ( b _ { a } ^ { - 1 } ) = - b _ { a } ^ { - 1 } \\circ ( \\mathcal { L } _ { R } b _ { a } ) \\circ b _ { a } ^ { - 1 } = - b _ { a } ^ { - 1 } \\circ ( 2 b _ { a } ) \\circ b _ { a } ^ { - 1 } = - 2 b _ { a } ^ { - 1 } .",
+      "native_glyph_agreement_before_reconciliation": 0.8039,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_085",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            141.462,
+            204.19661574843758,
+            453.81692575999995,
+            218.90270656515224
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LRJi = -LR(b-1 j ) ◦ bk - b-1 j ◦ (LRbk) = 2b-1 j ◦ bk - 2b-1 j ◦ bk = 0.",
+      "raw_model_latex": "\\mathcal { L } _ { R } J _ { i } = - \\mathcal { L } _ { R } ( b _ { j } ^ { - 1 } ) \\circ b _ { k } - b _ { j } ^ { - 1 } \\circ ( \\mathcal { L } _ { R } b _ { k } ) = 2 b _ { j } ^ { - 1 } \\circ b _ { k } - 2 b _ { j } ^ { - 1 } \\circ b _ { k } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.84,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_086",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            78.09400000000001,
+            301.42461574843753,
+            331.61965936,
+            316.9895746484376
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.14) ̂ g = dr2 + r2gP",
+      "raw_model_latex": "\\widehat { g } = d r ^ { 2 } + r ^ { 2 } g _ { P }",
+      "native_glyph_agreement_before_reconciliation": 0.7692,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_087",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            78.09399999999994,
+            400.5286447484376,
+            327.63754797999985,
+            411.2557065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.15) LR ̂Ωi = 2̂Ωi.",
+      "raw_model_latex": "\\mathcal { L } _ { R } \\Omega _ { i } = 2 \\Omega _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.75,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_088",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            78.09400000000001,
+            479.0046447484375,
+            320.46892576,
+            489.7317065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.16) LRIi = 0.",
+      "raw_model_latex": "\\mathcal { L } _ { R } I _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.7,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_089",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            78.094,
+            530.5896447484375,
+            321.97491627999995,
+            543.6765746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.17) LR̂ g = 2̂ g.",
+      "raw_model_latex": "\\mathcal { L } _ { R } \\widehat { g } = 2 \\widehat { g } .",
+      "native_glyph_agreement_before_reconciliation": 0.7,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_090",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            78.094,
+            580.9816447484376,
+            427.4287639599999,
+            594.0685746484376
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.18) ̂ g(∂r, ∂r) = 1, ̂ g(∂r, U) = 0 for every U ∈ ker(dr).",
+      "raw_model_latex": "\\widehat { g } ( \\partial _ { r } , \\partial _ { r } ) = 1 , \\quad \\widehat { g } ( \\partial _ { r } , U ) = 0 \\quad \\text {for every } U \\in \\ker ( d r ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8767,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_091",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            196.894,
+            672.9586447484375,
+            398.38392575999995,
+            683.6327065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "[R, ˜X] = [r∂r, ˜X] = r[∂r, ˜X] - ˜X(r)∂r = 0.",
+      "raw_model_latex": "[ R , X ] = [ r \\partial _ { r } , X ] = r [ \\partial _ { r } , X ] - X ( r ) \\partial _ { r } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_092",
+      "locations": [
+        {
+          "page": 12,
+          "bbox": [
+            171.06399999999996,
+            712.6636447484375,
+            424.2097406299999,
+            763.7065746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "2̂ g( ˜X, ˜ Y ) = (LR̂ g)( ˜X, ˜ Y ) = R(̂ g( ˜X, ˜ Y )) - ̂ g([R, ˜X], ˜ Y ) - ̂ g( ˜X, [R, ˜ Y ]) = r ∂r (̂ g( ˜X, ˜ Y )).",
+      "raw_model_latex": "2 \\widehat { g } ( X , Y ) & = ( \\mathcal { L } _ { R } \\widehat { g } ) ( X , Y ) \\\\ & = R ( \\widehat { g } ( \\widetilde { X } , \\widetilde { Y } ) ) - \\widehat { g } ( [ R , \\widetilde { X } ] , \\widetilde { Y } ) - \\widehat { g } ( \\widetilde { X } , [ R , \\widetilde { Y } ] ) \\\\ & = r \\, \\partial _ { r } ( \\widehat { g } ( \\widetilde { X } , \\widetilde { Y } ) ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_093",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            84.21099999999994,
+            105.80364474843736,
+            511.06784820999997,
+            130.2658353518957
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "∂r (r-2 ̂ g( ˜X, ˜ Y )) = -2r-3 ̂ g( ˜X, ˜ Y ) + r-2∂r (̂ g( ˜X, ˜ Y )) = -2r-3 ̂ g( ˜X, ˜ Y ) + r-2 2r ̂ g( ˜X, ˜ Y ) = 0.",
+      "raw_model_latex": "\\partial _ { r } \\left ( r ^ { - 2 } \\widehat { g } ( \\widetilde { X } , \\widetilde { Y } ) \\right ) = - 2 r ^ { - 3 } \\widehat { g } ( \\widetilde { X } , \\widetilde { Y } ) + r ^ { - 2 } \\partial _ { r } \\left ( \\widehat { g } ( \\widetilde { X } , \\widetilde { Y } ) \\right ) = - 2 r ^ { - 3 } \\widehat { g } ( \\widetilde { X } , \\widetilde { Y } ) + r ^ { - 2 } \\frac { 2 } { r } \\widehat { g } ( \\widetilde { X } , \\widetilde { Y } ) = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_094",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            178.2549999999999,
+            150.19051064843768,
+            417.0236449799999,
+            164.4655746484376
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(gP )p(v, w) := ̂ g(p,1) ((v, 0), (w, 0)), v, w ∈ TpP.",
+      "raw_model_latex": "( g _ { P } ) _ { p } ( v , w ) \\colon = \\widehat { g } _ { ( p , 1 ) } ( ( v , 0 ) , ( w , 0 ) ) , \\quad v , w \\in T _ { p } P .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_095",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            231.02299999999988,
+            185.53561574843764,
+            364.2518595799998,
+            201.1015746484377
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "r ↦-→ r-2 ̂ g(p,r) ( ˜X(p,r), ˜ Y(p,r) )",
+      "raw_model_latex": "r \\longmapsto r ^ { - 2 } \\widehat { g } _ { ( p , r ) } \\left ( \\bar { X } _ { ( p , r ) } , \\bar { Y } _ { ( p , r ) } \\right )",
+      "native_glyph_agreement_before_reconciliation": 0.913,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_096",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            78.09399999999982,
+            221.1446157484378,
+            387.17609696999995,
+            236.71057464843773
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.20) ̂ g(p,r) ( ˜X(p,r), ˜ Y(p,r) ) = r2 (gP )p(Xp, Yp).",
+      "raw_model_latex": "\\widehat { g } _ { ( p , r ) } ( \\tilde { X } _ { ( p , r ) } , \\tilde { Y } _ { ( p , r ) } ) = r ^ { 2 } ( g _ { P } ) _ { p } ( X _ { p } , Y _ { p } ) .",
+      "native_glyph_agreement_before_reconciliation": 0.9143,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_097",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            243.662,
+            339.1786157484375,
+            351.11478516999995,
+            365.6083800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂Ωi = r dr ∧ αi + r2 2 dαi",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } = r \\, d r \\wedge \\alpha _ { i } + \\frac { r ^ { 2 } } { 2 } d \\alpha _ { i }",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_098",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            149.85499999999996,
+            384.7066157484375,
+            445.4195637999999,
+            400.27257464843746
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "r2αi(X) = ̂Ωi(R, X) = ̂ g(R, IiX) = -̂ g(IiR, X) = r2gP (ξi, X).",
+      "raw_model_latex": "r ^ { 2 } \\alpha _ { i } ( X ) = \\widehat { \\Omega } _ { i } ( R , X ) = \\widehat { g } ( R , I _ { i } X ) = - \\widehat { g } ( I _ { i } R , X ) = r ^ { 2 } g _ { P } ( \\xi _ { i } , X ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_099",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            220.686,
+            435.8126447484375,
+            374.59054798,
+            446.5397065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "gP (ξi, ξj) = δij, αi(ξj) = δij.",
+      "raw_model_latex": "g _ { P } ( \\xi _ { i } , \\xi _ { j } ) = \\delta _ { i j } , \\quad \\alpha _ { i } ( \\xi _ { j } ) = \\delta _ { i j } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_100",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            246.819,
+            468.39761574843743,
+            348.45274510999997,
+            483.96357464843743
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g(R, IiX) = r2αi(X).",
+      "raw_model_latex": "\\widehat { g } ( R , I _ { i } X ) = r ^ { 2 } \\alpha _ { i } ( X ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_101",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            244.707,
+            531.8446447484375,
+            350.5672975399999,
+            542.5187065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "IiX = ϕiX + αi(X)R.",
+      "raw_model_latex": "I _ { i } X = \\phi _ { i } X + \\alpha _ { i } ( X ) R .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_102",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            206.82699999999997,
+            565.0186157484376,
+            388.45092576,
+            579.2327065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ϕ2i = - IdT P +αi ⊗ ξi, αi ◦ ϕi = 0.",
+      "raw_model_latex": "\\phi _ { i } ^ { 2 } = - \\, I d _ { T P } + \\alpha _ { i } \\otimes \\xi _ { i } , \\quad \\alpha _ { i } \\circ \\phi _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.913,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_103",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            200.506,
+            602.5626447484375,
+            394.76828962,
+            613.2897065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "gP (ϕiX, ϕiY ) = gP (X, Y ) - αi(X)αi(Y ).",
+      "raw_model_latex": "g _ { P } ( \\phi _ { i } X , \\phi _ { i } Y ) = g _ { P } ( X , Y ) - \\alpha _ { i } ( X ) \\alpha _ { i } ( Y ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_104",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            189.091,
+            650.5786447484376,
+            406.1845479799999,
+            677.5877065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ϕk = ϕiϕj - αj ⊗ ξi = -ϕjϕi + αi ⊗ ξj, ξk = ϕiξj = -ϕjξi, αk = αi ◦ ϕj = -αj ◦ ϕi.",
+      "raw_model_latex": "\\phi _ { k } = \\phi _ { i } \\phi _ { j } - \\alpha _ { j } \\otimes \\xi _ { i } = - \\phi _ { j } \\phi _ { i } + \\alpha _ { i } \\otimes \\xi _ { j } , \\\\ \\xi _ { k } = \\phi _ { i } \\xi _ { j } = - \\phi _ { j } \\xi _ { i } , \\quad \\alpha _ { k } = \\alpha _ { i } \\circ \\phi _ { j } = - \\alpha _ { j } \\circ \\phi _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.963,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_105",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            169.99099999999999,
+            712.1156157484376,
+            426.47874063,
+            738.5453800484376
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "r2 2 dαi(X, Y ) = ̂Ωi(X, Y ) = ̂ g(X, IiY ) = r2gP (X, ϕiY ).",
+      "raw_model_latex": "\\frac { r ^ { 2 } } { 2 } d \\alpha _ { i } ( X , Y ) = \\widehat { \\Omega } _ { i } ( X , Y ) = \\widehat { g } ( X , I _ { i } Y ) = r ^ { 2 } g _ { P } ( X , \\phi _ { i } Y ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_106",
+      "locations": [
+        {
+          "page": 13,
+          "bbox": [
+            237.176,
+            755.0036447484375,
+            358.09719265,
+            765.7307065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dαi(X, Y ) = 2gP (X, ϕiY )",
+      "raw_model_latex": "d \\alpha _ { i } ( X , Y ) = 2 g _ { P } ( X , \\phi _ { i } Y )",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_107",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            78.094,
+            157.3486157484375,
+            378.66809697,
+            170.55470656515217
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.21) (M, g) = (P 4l+3 , gP ) × (N 4m, gN ),",
+      "raw_model_latex": "( M , g ) = ( P ^ { 4 l + 3 } , g _ { P } ) \\times ( N ^ { 4 m } , g _ { N } ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.88,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_108",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            78.094,
+            219.3416447484375,
+            335.75054797999996,
+            243.83738004843747
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.22) Φi = 1 2 dαi + ωi.",
+      "raw_model_latex": "\\Phi _ { i } = \\frac { 1 } { 2 } d \\alpha _ { i } + \\omega _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.8,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_109",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            78.09399999999997,
+            264.6486447484375,
+            486.49554798,
+            289.14538004843746
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(4.23) ιZj ωi = 0 for all i, j, αi = 1 2 ιZj dαk = - 1 2 ιZk dαj, [Zi, Zj] = 2Zk.",
+      "raw_model_latex": "\\iota _ { Z _ { j } } \\omega _ { i } = 0 \\quad \\text {for all } i , j , \\quad \\alpha _ { i } = \\frac { 1 } { 2 } \\iota _ { Z _ { j } } d \\alpha _ { k } = - \\frac { 1 } { 2 } \\iota _ { Z _ { k } } d \\alpha _ { j } , \\quad [ Z _ { i } , Z _ { j } ] = 2 Z _ { k } .",
+      "native_glyph_agreement_before_reconciliation": 0.94,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_110",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            249.387,
+            327.0015106484375,
+            345.88854797999994,
+            354.2723800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂Ωi = d( r2 2 αi) + ωi.",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) + \\omega _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_111",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            170.626,
+            420.4506447484375,
+            424.64766622999997,
+            430.0833800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "TM = E ⊕F, rank E = 4l + 3, rank F = 4m.",
+      "raw_model_latex": "T M = \\mathcal { E } \\oplus \\mathcal { F } , \\quad r a n k \\, \\mathcal { E } = 4 l + 3 , \\quad r a n k \\, \\mathcal { F } = 4 m .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_112",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            243.322,
+            467.6634363484375,
+            351.95354797999994,
+            481.8297065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "αi = αP i , ωi = ωN i ,",
+      "raw_model_latex": "\\alpha _ { i } = \\alpha _ { i } ^ { P } , \\quad \\omega _ { i } = \\omega _ { i } ^ { N } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8333,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_113",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            189.328,
+            525.0920993484375,
+            405.94754797999985,
+            541.2735746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "U × R>0 ∼= (P × R>0) × N, ̂ g = ̂ gP + gN .",
+      "raw_model_latex": "U \\times \\mathbb { R } _ { > 0 } \\cong ( P \\times \\mathbb { R } _ { > 0 } ) \\times N , \\quad \\widehat { g } = \\widehat { g } _ { P } + g _ { N } .",
+      "native_glyph_agreement_before_reconciliation": 0.9362,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_114",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            237.412,
+            605.8366157484375,
+            357.86354797999996,
+            621.4015746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g = dr ⊗ dr + r2gP + gN .",
+      "raw_model_latex": "\\widehat { g } = d r \\otimes d r + r ^ { 2 } g _ { P } + g _ { N } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_115",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            266.62699999999995,
+            640.3586447484375,
+            328.64954798,
+            651.0847065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "g = gP + gN .",
+      "raw_model_latex": "g = g _ { P } + g _ { N } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_116",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            258.011,
+            698.9196447484375,
+            337.2655479799999,
+            723.4153800484376
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Φi := 1 2 dαi + ωi.",
+      "raw_model_latex": "\\Phi _ { i } \\colon = \\frac { 1 } { 2 } d \\alpha _ { i } + \\omega _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_117",
+      "locations": [
+        {
+          "page": 14,
+          "bbox": [
+            190.817,
+            755.0036447484375,
+            404.46120797,
+            765.6777065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "g(Zi, X) = αi(X), g(X, ϕiY ) = Φi(X, Y )",
+      "raw_model_latex": "g ( Z _ { i } , X ) = \\alpha _ { i } ( X ) , \\quad g ( X , \\phi _ { i } Y ) = \\Phi _ { i } ( X , Y )",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_118",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            162.22,
+            97.38543634843745,
+            433.05264722,
+            111.55170656515213
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dαP i (X, Y ) = 2gP (X, ϕPi Y ), ωN i (U, V ) = gN (U, I N i V )",
+      "raw_model_latex": "d \\alpha _ { i } ^ { P } ( X , Y ) = 2 g _ { P } ( X , \\phi _ { i } ^ { P } Y ) , \\quad \\omega _ { i } ^ { N } ( U , V ) = g _ { N } ( U , I _ { i } ^ { N } V )",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_119",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            222.038,
+            133.26943634843747,
+            373.23754797999993,
+            147.43570656515215
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Zi = (ξP i , 0), ϕi = ϕPi ⊕ I N i .",
+      "raw_model_latex": "Z _ { i } = ( \\xi _ { i } ^ { P } , 0 ) , \\quad \\phi _ { i } = \\phi _ { i } ^ { P } \\oplus I _ { i } ^ { N } .",
+      "native_glyph_agreement_before_reconciliation": 0.85,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_120",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            113.31800000000001,
+            181.93961574843752,
+            481.95628962,
+            196.15370656515222
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ϕ2i = - IdT M +αi ⊗ Zi, αi(Zi) = 1, g(ϕiX, ϕiY ) = g(X, Y ) - αi(X)αi(Y ).",
+      "raw_model_latex": "\\phi _ { i } ^ { 2 } = - \\text {Id} _ { T M } + \\alpha _ { i } \\otimes Z _ { i } , \\ \\ \\alpha _ { i } ( Z _ { i } ) = 1 , \\ \\ g ( \\phi _ { i } X , \\phi _ { i } Y ) = g ( X , Y ) - \\alpha _ { i } ( X ) \\alpha _ { i } ( Y ) .",
+      "native_glyph_agreement_before_reconciliation": 0.98,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_121",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            185.07999999999998,
+            220.79664474843764,
+            410.19554797999996,
+            247.80570656515226
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ϕk = ϕiϕj - αj ⊗ Zi = -ϕjϕi + αi ⊗ Zj, Zk = ϕiZj = -ϕjZi, αk = αi ◦ ϕj = -αj ◦ ϕi.",
+      "raw_model_latex": "\\phi _ { k } & = \\phi _ { i } \\phi _ { j } - \\alpha _ { j } \\otimes Z _ { i } = - \\phi _ { j } \\phi _ { i } + \\alpha _ { i } \\otimes Z _ { j } , \\\\ Z _ { k } & = \\phi _ { i } Z _ { j } = - \\phi _ { j } Z _ { i } , \\quad \\alpha _ { k } = \\alpha _ { i } \\circ \\phi _ { j } = - \\alpha _ { j } \\circ \\phi _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.963,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_122",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            198.255,
+            294.12664474843757,
+            397.02292575999996,
+            305.6882883591004
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "αi(Zi) = 1, ιZi dαi = 0, ιZi ωi = 0,",
+      "raw_model_latex": "\\alpha _ { i } ( Z _ { i } ) = 1 , \\quad \\iota _ { Z _ { i } } d \\alpha _ { i } = 0 , \\quad \\iota _ { Z _ { i } } \\omega _ { i } = 0 ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_123",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            116.412,
+            351.40461574843755,
+            478.8635479799999,
+            365.6197065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Ni(X, Y ) := [ϕiX, ϕiY ] - ϕi[ϕiX, Y ] - ϕi[X, ϕiY ] + ϕ2i [X, Y ] + dαi(X, Y )Zi.",
+      "raw_model_latex": "\\mathcal { N } _ { i } ( X , Y ) \\colon = [ \\phi _ { i } X , \\phi _ { i } Y ] - \\phi _ { i } [ \\phi _ { i } X , Y ] - \\phi _ { i } [ X , \\phi _ { i } Y ] + \\phi _ { i } ^ { 2 } [ X , Y ] + d \\alpha _ { i } ( X , Y ) Z _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 0.9811,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_124",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            186.524,
+            455.9036447484375,
+            408.7558472,
+            466.5787065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "[X, Y ] = [ϕiX, Y ] = [X, ϕiY ] = [ϕiX, ϕiY ] = 0.",
+      "raw_model_latex": "\\left ( X , Y \\right ) = \\left [ \\phi _ { i } X , Y \\right ] = \\left [ X , \\phi _ { i } Y \\right ] = \\left [ \\phi _ { i } X , \\phi _ { i } Y \\right ] = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.9333,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_125",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            208.851,
+            544.4626157484375,
+            386.42692575999996,
+            557.6157065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "αi ∧ (dαi) 2l+1 ̸= 0, (dαi) 2l+2 = 0.",
+      "raw_model_latex": "\\alpha _ { i } \\wedge ( d \\alpha _ { i } ) ^ { 2 l + 1 } \\neq 0 , \\quad ( d \\alpha _ { i } ) ^ { 2 l + 2 } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.9615,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_126",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            116.583,
+            646.6804363484375,
+            478.68774511000004,
+            660.8467065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dαk(Zj, X) = 2gP (ξP j , ϕPk XP ) = -2gP (ϕPk ξP j , XP ) = 2gP (ξP i , XP ) = 2αi(X).",
+      "raw_model_latex": "d \\alpha _ { k } ( Z _ { j } , X ) = 2 g _ { P } ( \\xi _ { j } ^ { P } , \\phi _ { k } ^ { P } X _ { P } ) = - 2 g _ { P } ( \\phi _ { k } ^ { P } \\xi _ { j } ^ { P } , X _ { P } ) = 2 g _ { P } ( \\xi _ { i } ^ { P } , X _ { P } ) = 2 \\alpha _ { i } ( X ) .",
+      "native_glyph_agreement_before_reconciliation": 0.9107,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_127",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            232.5660000000001,
+            686.0806447484375,
+            362.70954797999997,
+            710.5763800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "αi = 1 2 ιZj dαk = - 1 2 ιZk dαj.",
+      "raw_model_latex": "\\alpha _ { i } = \\frac { 1 } { 2 } \\iota _ { Z _ { j } } d \\alpha _ { k } = - \\frac { 1 } { 2 } \\iota _ { Z _ { k } } d \\alpha _ { j } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_128",
+      "locations": [
+        {
+          "page": 15,
+          "bbox": [
+            172.113,
+            744.6814363484374,
+            423.16354797999986,
+            762.4992883591003
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "[ξP i , ξP j ] = ∇PξP i ξP j - ∇PξP j ξP i = -ϕPj ξP i + ϕPi ξP j = 2ξP k .",
+      "raw_model_latex": "[ \\xi _ { i } ^ { P } , \\xi _ { j } ^ { P } ] = \\nabla _ { \\xi _ { i } ^ { P } } ^ { P } \\xi _ { j } ^ { P } - \\nabla _ { \\xi _ { j } ^ { P } } ^ { P } \\xi _ { i } ^ { P } = - \\phi _ { j } ^ { P } \\xi _ { i } ^ { P } + \\phi _ { i } ^ { P } \\xi _ { j } ^ { P } = 2 \\xi _ { k } ^ { P } .",
+      "native_glyph_agreement_before_reconciliation": 0.6809,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_129",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            249.286,
+            146.37161574843742,
+            345.4918141099999,
+            160.58570656515212
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "αi ∧ (dαi) 2l+1 ∧ ω2m i",
+      "raw_model_latex": "\\alpha _ { i } \\wedge ( d \\alpha _ { i } ) ^ { 2 l + 1 } \\wedge \\omega _ { i } ^ { 2 m }",
+      "native_glyph_agreement_before_reconciliation": 0.9412,
+      "glyph_corrections": [
+        {
+          "before": "",
+          "after": "i",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_130",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            195.07,
+            193.63161574843753,
+            400.20892575999994,
+            208.3367065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(dαi) 2l+2 = 0, ω2m+1 i = 0, dωi = 0.",
+      "raw_model_latex": "( d \\alpha _ { i } ) ^ { 2 l + 2 } = 0 , \\quad \\omega _ { i } ^ { 2 m + 1 } = 0 , \\quad d \\omega _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.96,
+      "glyph_corrections": [
+        {
+          "before": "",
+          "after": "i",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_131",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            245.564,
+            273.4465106484374,
+            349.2137712199999,
+            305.37921404843746
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(d( r2 2 αi) , ωi) i=1,2,3",
+      "raw_model_latex": "\\left ( d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) , \\omega _ { i } \\right ) _ { i = 1 , 2 , 3 }",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_132",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            238.92699999999996,
+            327.39861574843746,
+            355.00118533,
+            342.9645746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g = dr ⊗ dr + r2gP + gN",
+      "raw_model_latex": "\\widehat { g } = d r \\otimes d r + r ^ { 2 } g _ { P } + g _ { N }",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_133",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            249.38699999999997,
+            357.3585106484375,
+            345.88854797999994,
+            384.6293800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂Ωi = d( r2 2 αi) + ωi.",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) + \\omega _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_134",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            155.86699999999993,
+            497.6566157484375,
+            439.40934187999994,
+            513.2215746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g(R, U) = dr(R) dr(U) + r2gP (R, U) + gN (R, U) = r dr(U).",
+      "raw_model_latex": "\\widehat { g } ( R , U ) = d r ( R ) \\, d r ( U ) + r ^ { 2 } g _ { P } ( R , U ) + g _ { N } ( R , U ) = r \\, d r ( U ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_135",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            268.01300000000003,
+            686.5626447484375,
+            326.55205931999996,
+            697.3787065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "[ξi, ξj] = c ξk",
+      "raw_model_latex": "[ \\xi _ { i } , \\xi _ { j } ] = c \\, \\xi _ { k }",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_136",
+      "locations": [
+        {
+          "page": 16,
+          "bbox": [
+            214.437,
+            751.9090993484375,
+            380.83809697000004,
+            765.7307065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(M, g0) ∼= (P 4l+3 , gP ) × (N 4m, gN ),",
+      "raw_model_latex": "( M , g _ { 0 } ) \\cong ( P ^ { 4 l + 3 } , g _ { P } ) \\times ( N ^ { 4 m } , g _ { N } ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.9362,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_137",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            219.124,
+            123.3114363484375,
+            376.15154798,
+            137.47770656515218
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dαi = 2λΦPi , Φi = ΦPi + ΦNi .",
+      "raw_model_latex": "d \\alpha _ { i } = 2 \\lambda \\Phi _ { i } ^ { P } , \\quad \\Phi _ { i } = \\Phi _ { i } ^ { P } + \\Phi _ { i } ^ { N } .",
+      "native_glyph_agreement_before_reconciliation": 0.85,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_138",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            253.981,
+            167.01164474843745,
+            341.29454797999995,
+            191.50738004843743
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Θi := Φi - 1 2λ dαi.",
+      "raw_model_latex": "\\Theta _ { i } \\colon = \\Phi _ { i } - \\frac { 1 } { 2 \\lambda } d \\alpha _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_139",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            164.57,
+            276.3006157484375,
+            429.0306593600001,
+            290.5147065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ϕ′i = ϕPi , ξ ′i = λ-1 ξP i , α′i = λαP i , g′P = λ2gP",
+      "raw_model_latex": "\\phi _ { i } ^ { \\prime } = \\phi _ { i } ^ { P } , \\quad \\xi _ { i } ^ { \\prime } = \\lambda ^ { - 1 } \\xi _ { i } ^ { P } , \\quad \\alpha _ { i } ^ { \\prime } = \\lambda \\alpha _ { i } ^ { P } , \\quad g _ { P } ^ { \\prime } = \\lambda ^ { 2 } g _ { P }",
+      "native_glyph_agreement_before_reconciliation": 0.7576,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_140",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            211.93000000000012,
+            312.23061574843746,
+            383.34946465,
+            326.44570656515214
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dα′i = 2λ2gP ( · , ϕPi · ) = 2g′P ( · , ϕ′i · ).",
+      "raw_model_latex": "d \\alpha _ { i } ^ { \\prime } = 2 \\lambda ^ { 2 } g _ { P } ( \\cdot , \\phi _ { i } ^ { P } \\cdot ) = 2 g _ { P } ^ { \\prime } ( \\cdot , \\phi _ { i } ^ { \\prime } \\cdot ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8667,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_141",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            225.09600000000003,
+            348.1514363484374,
+            369.68177122,
+            362.31770656515215
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(α′i, ωi)i=1,2,3 = (λαi, Θi)i=1,2,3",
+      "raw_model_latex": "( \\alpha _ { i } ^ { \\prime } , \\omega _ { i } ) _ { i = 1 , 2 , 3 } = ( \\lambda \\alpha _ { i } , \\Theta _ { i } ) _ { i = 1 , 2 , 3 }",
+      "native_glyph_agreement_before_reconciliation": 0.96,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_142",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            250.055,
+            390.37651064843743,
+            344.72178517,
+            417.6473800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂Ωi = d( r2 2 α′i ) + Θi",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } ^ { \\prime } \\right ) + \\Theta _ { i }",
+      "native_glyph_agreement_before_reconciliation": 0.9333,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_143",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            254.674,
+            461.83961574843755,
+            340.60154797999996,
+            475.0457065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "gcan = λ2gP + gN .",
+      "raw_model_latex": "g _ { c a n } = \\lambda ^ { 2 } g _ { P } + g _ { N } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_144",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            252.926,
+            567.5786447484376,
+            342.35009696999987,
+            578.2537065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(αi, ωi) := (αi, Φi).",
+      "raw_model_latex": "( \\alpha _ { i } , \\omega _ { i } ) \\colon = ( \\alpha _ { i } , \\Phi _ { i } ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_145",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            209.06,
+            628.9515106484375,
+            386.2155479799999,
+            656.2223800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂Ωi = d( r2 2 αi) + Φi = r dr ∧ αi + Φi.",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) + \\Phi _ { i } = r \\, d r \\wedge \\alpha _ { i } + \\Phi _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_146",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            217.3139999999999,
+            675.2186447484376,
+            377.96154798,
+            699.6808353518958
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g = r2 dr ⊗ dr + g0, T = 1r ∂r,",
+      "raw_model_latex": "\\widehat { g } = r ^ { 2 } \\, d r \\otimes d r + g _ { 0 } , \\quad T = \\frac { 1 } { r } \\partial _ { r } ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_147",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            209.502,
+            719.1896447484374,
+            384.25447517,
+            729.8637065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "IiT = -ξi, IiX = ϕiX + αi(X)T",
+      "raw_model_latex": "I _ { i } T = - \\xi _ { i } , \\quad I _ { i } X = \\phi _ { i } X + \\alpha _ { i } ( X ) T",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_148",
+      "locations": [
+        {
+          "page": 17,
+          "bbox": [
+            166.058,
+            752.5246157484374,
+            429.2223954499998,
+            768.0895746484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "I 2 i = - Id, IiIj = Ik = -IjIi, ̂ g(IiU, IiV ) = ̂ g(U, V ).",
+      "raw_model_latex": "I _ { i } ^ { 2 } = - \\text {Id} , \\quad I _ { i } I _ { j } = I _ { k } = - I _ { j } I _ { i } , \\quad \\widehat { g } ( I _ { i } U , I _ { i } V ) = \\widehat { g } ( U , V ) .",
+      "native_glyph_agreement_before_reconciliation": 0.9722,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_149",
+      "locations": [
+        {
+          "page": 18,
+          "bbox": [
+            200.658,
+            101.55064474843755,
+            394.6121971299999,
+            148.06370656515207
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g(U, IiV ) = Φi(X, Y ) + aαi(Y ) - bαi(X) = (r dr ∧ αi + Φi)(U, V ) = ̂Ωi(U, V ).",
+      "raw_model_latex": "\\hat { g } ( U , I _ { i } V ) & = \\Phi _ { i } ( X , Y ) + a \\alpha _ { i } ( Y ) - b \\alpha _ { i } ( X ) \\\\ & = ( r \\, d r \\wedge \\alpha _ { i } + \\Phi _ { i } ) ( U , V ) \\\\ & = \\widehat { \\Omega } _ { i } ( U , V ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_150",
+      "locations": [
+        {
+          "page": 18,
+          "bbox": [
+            256.283,
+            182.95851064843748,
+            338.9925479799999,
+            210.2293800484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(d( r2 2 αi) , Φi) .",
+      "raw_model_latex": "\\left ( d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) , \\Phi _ { i } \\right ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_151",
+      "locations": [
+        {
+          "page": 18,
+          "bbox": [
+            168.389,
+            402.41164474843754,
+            426.8822157600001,
+            413.1112140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "˜B ×ρ F := ( ˜B × F )/π1(B), γ · (b, y) = (γb, ρ(γ)y).",
+      "raw_model_latex": "B \\times _ { \\rho } F \\colon = ( B \\times F ) / \\pi _ { 1 } ( B ) , \\quad \\gamma \\cdot ( b , y ) = ( \\gamma b , \\rho ( \\gamma ) y ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_152",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            186.183,
+            149.0986157484375,
+            409.08982036,
+            162.2762140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "M = (S4l+3 × T 4m)/Z2, (x, v) ∼ (-x, -v),",
+      "raw_model_latex": "M = ( S ^ { 4 l + 3 } \\times T ^ { 4 m } ) / \\mathbb { Z } _ { 2 } , \\quad ( x , v ) \\sim ( - x , - v ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_153",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            198.762,
+            308.49461574843747,
+            396.5128823299999,
+            321.67321404843744
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ρ(e1) = e2πiθ Id, ρ(ea) = Id (a ≥ 2),",
+      "raw_model_latex": "\\rho ( e _ { 1 } ) = e ^ { 2 \\pi i \\theta } \\, I d , \\quad \\rho ( e _ { a } ) = I d \\quad ( a \\geq 2 ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_154",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            78.09400000000001,
+            489.64261574843755,
+            427.06392576,
+            501.75538004843753
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.1) α ∧ (dα)p ∧ β ∧ (dβ)q ̸= 0, (dα)p+1 = (dβ)q+1 = 0.",
+      "raw_model_latex": "\\alpha \\wedge ( d \\alpha ) ^ { p } \\wedge \\beta \\wedge ( d \\beta ) ^ { q } \\neq 0 , \\quad ( d \\alpha ) ^ { p + 1 } = ( d \\beta ) ^ { q + 1 } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.9067,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_155",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            182.14100000000008,
+            527.0906447484375,
+            413.13137431,
+            536.7233800484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "C(α) = ker α ∩ ker dα, C(β) = ker β ∩ ker dβ.",
+      "raw_model_latex": "\\mathcal { C } ( \\alpha ) = \\ker \\alpha \\cap \\ker d \\alpha , \\quad \\mathcal { C } ( \\beta ) = \\ker \\beta \\cap \\ker d \\beta .",
+      "native_glyph_agreement_before_reconciliation": 0.76,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_156",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            113.91300000000007,
+            562.0596447484376,
+            481.35930227,
+            572.7867065651523
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "α(Z) = β(W ) = 1, α(W ) = β(Z) = 0, ιZdα = ιZdβ = ιW dα = ιW dβ = 0.",
+      "raw_model_latex": "\\alpha ( Z ) = \\beta ( W ) = 1 , \\quad \\alpha ( W ) = \\beta ( Z ) = 0 , \\quad \\iota _ { Z } d \\alpha = \\iota _ { Z } d \\beta = \\iota _ { W } d \\alpha = \\iota _ { W } d \\beta = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_157",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            78.09400000000001,
+            635.8826447484375,
+            344.67313123999986,
+            645.5153800484376
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.2) T M = C(α) ⊕ C(β).",
+      "raw_model_latex": "T M = \\mathcal { C } ( \\alpha ) \\oplus \\mathcal { C } ( \\beta ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.8,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_158",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            78.094,
+            702.1035106484375,
+            378.22154797999997,
+            729.3743800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.3) A = d( r2 2 α) , B = d( s2 2 β) .",
+      "raw_model_latex": "A = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha \\right ) , \\quad B = d \\left ( \\frac { s ^ { 2 } } { 2 } \\beta \\right ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8837,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_159",
+      "locations": [
+        {
+          "page": 19,
+          "bbox": [
+            78.09399999999997,
+            755.0036447484375,
+            405.40754797999995,
+            765.6777065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.4) ker A = C(α) ⊕ R∂s, ker B = C(β) ⊕ R∂r.",
+      "raw_model_latex": "\\ker A = \\mathcal { C } ( \\alpha ) \\oplus \\mathbb { R } \\partial _ { s } , \\quad \\ker B = \\mathcal { C } ( \\beta ) \\oplus \\mathbb { R } \\partial _ { r } .",
+      "native_glyph_agreement_before_reconciliation": 0.7925,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_160",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            78.094,
+            145.59661574843756,
+            412.37910379,
+            172.02638004843743
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.5) A = r dr ∧ α + r2 2 dα, B = s ds ∧ β + s2 2 dβ.",
+      "raw_model_latex": "A = r \\, d r \\wedge \\alpha + \\frac { r ^ { 2 } } { 2 } \\, d \\alpha , \\quad B = s \\, d s \\wedge \\beta + \\frac { s ^ { 2 } } { 2 } \\, d \\beta .",
+      "native_glyph_agreement_before_reconciliation": 0.9153,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_161",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            78.09399999999994,
+            192.4696157484376,
+            379.52192220000006,
+            218.89938004843748
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.6) ιV A = ra α - rα(X) dr + r2 2 ιXdα.",
+      "raw_model_latex": "\\iota _ { V } A = r a \\, \\alpha - r \\alpha ( X ) \\, d r + \\frac { r ^ { 2 } } { 2 } \\iota _ { X } d \\alpha .",
+      "native_glyph_agreement_before_reconciliation": 0.9057,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_162",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            180.279,
+            296.3556447484375,
+            414.9965577899999,
+            307.0297065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ker A ⊕ ker B = C(α) ⊕ C(β) ⊕ R∂r ⊕ R∂s = T ̂ M.",
+      "raw_model_latex": "\\ker A \\oplus \\ker B = \\mathcal { C } ( \\alpha ) \\oplus \\mathcal { C } ( \\beta ) \\oplus \\mathbb { R } \\partial _ { r } \\oplus \\mathbb { R } \\partial _ { s } = T M .",
+      "native_glyph_agreement_before_reconciliation": 0.8929,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_163",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            175.785,
+            357.5166157484375,
+            419.49292576,
+            383.9463800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Ap+1 = (p + 1) r2p+1 2p dr ∧ α ∧ (dα)p , Ap+2 = 0,",
+      "raw_model_latex": "A ^ { p + 1 } = \\frac { ( p + 1 ) \\, r ^ { 2 p + 1 } } { 2 ^ { p } } \\, d r \\wedge \\alpha \\wedge ( d \\alpha ) ^ { p } , \\quad A ^ { p + 2 } = 0 ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_164",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            176.03500000000003,
+            396.4616157484375,
+            419.24392575999997,
+            422.8913800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Bq+1 = (q + 1) s2q+1 2q ds ∧ β ∧ (dβ)q , Bq+2 = 0.",
+      "raw_model_latex": "B ^ { q + 1 } = \\frac { ( q + 1 ) \\, s ^ { 2 q + 1 } } { 2 ^ { q } } \\, d s \\wedge \\beta \\wedge ( d \\beta ) ^ { q } , \\quad B ^ { q + 2 } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_165",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            120.27199999999998,
+            437.6736157484375,
+            475.00354798,
+            464.1033800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Ap+1 ∧ Bq+1 = - (p + 1)(q + 1) r2p+1s2q+1 2p+q dr ∧ ds ∧ α ∧ (dα)p ∧ β ∧ (dβ)q ,",
+      "raw_model_latex": "A ^ { p + 1 } \\wedge B ^ { q + 1 } = - \\frac { ( p + 1 ) ( q + 1 ) \\, r ^ { 2 p + 1 } s ^ { 2 q + 1 } } { 2 ^ { p + q } } \\, d r \\wedge d s \\wedge \\alpha \\wedge ( d \\alpha ) ^ { p } \\wedge \\beta \\wedge ( d \\beta ) ^ { q } ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_166",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            163.352,
+            544.8035106484375,
+            431.9184253499999,
+            572.0743800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ωi := d( r2 2 π∗αi) , ̂ ηi := d( s2 2 π∗βi) , i = 1, 2, 3,",
+      "raw_model_latex": "\\widehat { \\omega } _ { i } \\colon = d \\left ( \\frac { r ^ { 2 } } { 2 } \\pi ^ { * } \\alpha _ { i } \\right ) , \\quad \\widehat { \\eta } _ { i } \\colon = d \\left ( \\frac { s ^ { 2 } } { 2 } \\pi ^ { * } \\beta _ { i } \\right ) , \\quad i = 1 , 2 , 3 ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_167",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            78.09400000000001,
+            642.9355106484376,
+            422.8834253499999,
+            670.2053800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.7) ̂Ωi = ̂ωi + ̂ ηi = d( r2 2 π∗αi + s2 2 π∗βi) , i = 1, 2, 3,",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } = \\widehat { \\omega } _ { i } + \\widehat { \\eta } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\pi ^ { * } \\alpha _ { i } + \\frac { s ^ { 2 } } { 2 } \\pi ^ { * } \\beta _ { i } \\right ) , \\quad i = 1 , 2 , 3 ,",
+      "native_glyph_agreement_before_reconciliation": 0.9275,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_168",
+      "locations": [
+        {
+          "page": 20,
+          "bbox": [
+            78.09399999999998,
+            735.6366447484376,
+            374.06405330999985,
+            748.7225746484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.8) ̂ g(R, ·) = r dr, ̂ g(S, ·) = s ds.",
+      "raw_model_latex": "\\hat { g } ( R , \\cdot ) = r \\, d r , \\quad \\hat { g } ( S , \\cdot ) = s \\, d s .",
+      "native_glyph_agreement_before_reconciliation": 0.8837,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_169",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            199.717,
+            286.61409934843743,
+            395.55854798,
+            301.4682140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "j ∗ 1,1T ̂ M ∼= T M ⊕ R∂r ⊕ R∂s ∼= T M ⊕ R2 ,",
+      "raw_model_latex": "j _ { 1 , 1 } ^ { * } T \\widehat { M } \\cong T M \\oplus \\mathbb { R } \\partial _ { r } \\oplus \\mathbb { R } \\partial _ { s } \\cong T M \\oplus \\mathbb { R } ^ { 2 } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8333,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_170",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            181.842,
+            338.5164363484375,
+            413.4335479799999,
+            351.67470656515223
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂Ωi(R, S) = 0, ιR ̂Ωi = π∗αi, ιS ̂Ωi = π∗βi.",
+      "raw_model_latex": "\\widehat { \\Omega } _ { i } ( R , S ) = 0 , \\quad \\iota _ { R } \\widehat { \\Omega } _ { i } = \\pi ^ { * } \\alpha _ { i } , \\quad \\iota _ { S } \\widehat { \\Omega } _ { i } = \\pi ^ { * } \\beta _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_171",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            170.15399999999988,
+            378.64864474843756,
+            425.1199390799997,
+            391.73557464843753
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g(IiR, IjR) = δij ̂ g(R, R), ̂ g(IiS, IjS) = δij ̂ g(S, S),",
+      "raw_model_latex": "\\widehat { g } ( I _ { i } \\widehat { R } , I _ { j } \\widehat { R } ) = \\delta _ { i j } \\widehat { g } ( \\widehat { R } , \\widehat { R } ) , \\quad \\widehat { g } ( I _ { i } \\widehat { S } , I _ { j } \\widehat { S } ) = \\delta _ { i j } \\widehat { g } ( \\widehat { S } , \\widehat { S } ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_172",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            239.50199999999984,
+            413.46864474843755,
+            355.77521318999976,
+            426.5555746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g(IiR, IjS) = δij ̂ g(R, S).",
+      "raw_model_latex": "\\hat { g } ( I _ { i } R , I _ { j } S ) = \\delta _ { i j } \\hat { g } ( R , S ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_173",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            247.76,
+            456.00051064843746,
+            347.51554797999995,
+            482.5915746484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(̂ g(R, R) ̂ g(R, S) ̂ g(R, S) ̂ g(S, S) ) .",
+      "raw_model_latex": "\\begin{pmatrix} \\widehat { g } ( R , R ) & \\widehat { g } ( R , S ) \\\\ \\widehat { g } ( R , S ) & \\widehat { g } ( S , S ) \\end{pmatrix} \\cdot",
+      "native_glyph_agreement_before_reconciliation": 0.9091,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_174",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            253.34,
+            584.8176447484375,
+            341.9355479799999,
+            595.4917065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "σi = dαi + αi ∧ βi.",
+      "raw_model_latex": "\\sigma _ { i } = d \\alpha _ { i } + \\alpha _ { i } \\wedge \\beta _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_175",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            169.7349999999999,
+            617.9776157484375,
+            425.54292575999995,
+            632.6827065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dσi = βi ∧ σi, σh+1 i = (h + 1)αi ∧ (dαi)h ∧ βi ̸= 0.",
+      "raw_model_latex": "d \\sigma _ { i } = \\beta _ { i } \\wedge \\sigma _ { i } , \\quad \\sigma _ { i } ^ { h + 1 } = ( h + 1 ) \\alpha _ { i } \\wedge ( d \\alpha _ { i } ) ^ { h } \\wedge \\beta _ { i } \\neq 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.9429,
+      "glyph_corrections": [
+        {
+          "before": "",
+          "after": "i",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_176",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            78.09400000000001,
+            717.3026447484375,
+            442.7113874300001,
+            728.0012140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.9) C(α1) = C(α2) = C(α3) = F, C(β1) = C(β2) = C(β3) = E.",
+      "raw_model_latex": "\\mathcal { C } ( \\alpha _ { 1 } ) = \\mathcal { C } ( \\alpha _ { 2 } ) = \\mathcal { C } ( \\alpha _ { 3 } ) = \\mathcal { F } , \\quad \\mathcal { C } ( \\beta _ { 1 } ) = \\mathcal { C } ( \\beta _ { 2 } ) = \\mathcal { C } ( \\beta _ { 3 } ) = \\mathcal { E } .",
+      "native_glyph_agreement_before_reconciliation": 0.9398,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_177",
+      "locations": [
+        {
+          "page": 21,
+          "bbox": [
+            160.74700000000013,
+            755.0036447484375,
+            434.5337736100001,
+            764.6363800484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "TM = E ⊕F, rank E = 4l + 3, rank F = 4m + 3.",
+      "raw_model_latex": "T M = \\mathcal { E } \\oplus \\mathcal { F } , \\quad \\text {rank } \\mathcal { E } = 4 l + 3 , \\quad \\text {rank } \\mathcal { F } = 4 m + 3 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_178",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            215.665,
+            144.93951064843748,
+            379.61139041999996,
+            172.2103800484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ωi = d( r2 2 αi) , ̂ ηi = d( s2 2 βi)",
+      "raw_model_latex": "\\widehat { \\omega } _ { i } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) , \\quad \\widehat { \\eta } _ { i } = d \\left ( \\frac { s ^ { 2 } } { 2 } \\beta _ { i } \\right )",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_179",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            78.094,
+            203.53264474843752,
+            409.2215479799999,
+            216.6195746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.10) ker ̂ωi = C(αi) ⊕ R∂s, ker ̂ ηi = C(βi) ⊕ R∂r;",
+      "raw_model_latex": "\\ker \\widehat { \\omega } _ { i } = \\mathcal { C } ( \\alpha _ { i } ) \\oplus \\mathbb { R } \\partial _ { s } , \\quad \\ker \\widehat { \\eta } _ { i } = \\mathcal { C } ( \\beta _ { i } ) \\oplus \\mathbb { R } \\partial _ { r } ;",
+      "native_glyph_agreement_before_reconciliation": 0.8065,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_180",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            188.39499999999998,
+            251.70651064843742,
+            406.8839257599998,
+            278.97738004843745
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "LR ̂ωi = d(LR ( r2 2 αi)) = 2̂ωi, LR ̂ ηi = 0.",
+      "raw_model_latex": "\\mathcal { L } _ { R } \\widehat { \\omega } _ { i } = d \\left ( \\mathcal { L } _ { R } \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } \\right ) \\right ) = 2 \\widehat { \\omega } _ { i } , \\quad \\mathcal { L } _ { R } \\widehat { \\eta } _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_181",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            169.32999999999998,
+            343.6884363484375,
+            425.94554798,
+            359.20657464843754
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ E = ker ̂ ηi = π∗E ⊕ R∂r, ̂ F = ker ̂ωi = π∗F ⊕ R∂s,",
+      "raw_model_latex": "\\hat { \\mathcal { E } } = \\ker \\widehat { \\eta } _ { i } = \\pi ^ { * } \\mathcal { E } \\oplus \\mathbb { R } \\partial _ { r } , \\quad \\hat { \\mathcal { F } } = \\ker \\widehat { \\omega } _ { i } = \\pi ^ { * } \\mathcal { F } \\oplus \\mathbb { R } \\partial _ { s } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_182",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            111.427,
+            410.3656447484375,
+            483.84601616,
+            423.45157464843743
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "rank ̂ E = dim ̂ M - rank ̂ ηi = 2pi + 2, rank ̂ F = dim ̂ M - rank ̂ωi = 2qi + 2.",
+      "raw_model_latex": "\\text {rank} \\, \\mathcal { E } = \\dim M - \\text {rank} \\, \\widehat { \\eta } _ { i } = 2 p _ { i } + 2 , \\quad \\text {rank} \\, \\mathcal { F } = \\dim M - \\text {rank} \\, \\widehat { \\omega } _ { i } = 2 q _ { i } + 2 .",
+      "native_glyph_agreement_before_reconciliation": 0.9318,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_183",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            94.64,
+            461.38264474843754,
+            500.63360192000005,
+            472.0577065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "pi = 2l + 1, qi = 2m + 1, rank E = 2pi + 1 = 4l + 3, rank F = 2qi + 1 = 4m + 3.",
+      "raw_model_latex": "p _ { i } = 2 l + 1 , \\quad q _ { i } = 2 m + 1 , \\quad \\text {rank} \\, \\mathcal { E } = 2 p _ { i } + 1 = 4 l + 3 , \\quad \\text {rank} \\, \\mathcal { J } = 2 q _ { i } + 1 = 4 m + 3 .",
+      "native_glyph_agreement_before_reconciliation": 0.9787,
+      "glyph_corrections": [
+        {
+          "before": "J",
+          "after": "F",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_184",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            173.681,
+            543.7450993484375,
+            421.59975316000003,
+            557.5667065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "U ∼= P 4l+3 × Q4m+3 , E|U = T P, F|U = T Q,",
+      "raw_model_latex": "U \\cong P ^ { 4 l + 3 } \\times Q ^ { 4 m + 3 } , \\quad \\mathcal { E } | _ { U } = T P , \\quad \\mathcal { F } | _ { U } = T Q ,",
+      "native_glyph_agreement_before_reconciliation": 0.9412,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_185",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            82.56300000000003,
+            582.1126447484374,
+            512.71592576,
+            592.8397065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "αi(Y ) = 0, LY αi = d(αi(Y )) + ιY dαi = 0, βi(X) = 0, LXβi = d(βi(X)) + ιXdβi = 0.",
+      "raw_model_latex": "\\alpha _ { i } ( Y ) = 0 , \\quad \\mathcal { L } _ { Y } \\alpha _ { i } = d ( \\alpha _ { i } ( Y ) ) + \\iota _ { Y } d \\alpha _ { i } = 0 , \\quad \\beta _ { i } ( X ) = 0 , \\quad \\mathcal { L } _ { X } \\beta _ { i } = d ( \\beta _ { i } ( X ) ) + \\iota _ { X } d \\beta _ { i } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_186",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            212.011,
+            674.1190993484375,
+            383.26409696999997,
+            688.9732140484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "U × R2>0 ∼= (P × R>0) × (Q × R>0),",
+      "raw_model_latex": "U \\times \\mathbb { R } _ { > 0 } ^ { 2 } \\cong ( P \\times \\mathbb { R } _ { > 0 } ) \\times ( Q \\times \\mathbb { R } _ { > 0 } ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_187",
+      "locations": [
+        {
+          "page": 22,
+          "bbox": [
+            203.71800000000002,
+            736.6165106484375,
+            391.55754798,
+            763.8873800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "ΩPi = d( r2 2 αP i ) , ΩQi = d( s2 2 βQ i ) .",
+      "raw_model_latex": "\\Omega _ { i } ^ { P } = d \\left ( \\frac { r ^ { 2 } } { 2 } \\alpha _ { i } ^ { P } \\right ) , \\quad \\Omega _ { i } ^ { Q } = d \\left ( \\frac { s ^ { 2 } } { 2 } \\beta _ { i } ^ { Q } \\right ) .",
+      "native_glyph_agreement_before_reconciliation": 0.8519,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_188",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            224.68200000000002,
+            115.37364474843775,
+            370.5935479799999,
+            128.46057464843773
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g = ̂ gP + ̂ gQ, Ii = Ji ⊕ Ki.",
+      "raw_model_latex": "\\widehat { g } = \\widehat { g } _ { P } + \\widehat { g } _ { Q } , \\quad I _ { i } = J _ { i } \\oplus K _ { i } .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_189",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            78.09400000000001,
+            211.1756157484374,
+            381.44254899000003,
+            224.38170656515206
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.11) (M, g) = (P 4l+3 , gP ) × (Q4m+3 , gQ)",
+      "raw_model_latex": "( M , g ) = ( P ^ { 4 l + 3 } , g _ { P } ) \\times ( Q ^ { 4 m + 3 } , g _ { Q } )",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_190",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            78.094,
+            261.26461574843745,
+            386.45654798000004,
+            276.8305746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.12) ̂ g = dr ⊗ dr + r2gP + ds ⊗ ds + s2gQ.",
+      "raw_model_latex": "\\widehat { g } = d r \\otimes d r + r ^ { 2 } g _ { P } + d s \\otimes d s + s ^ { 2 } g _ { Q } .",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_191",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            250.199,
+            356.89309934843743,
+            344.57881888,
+            370.1183800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "U ∼= P 4l+3 × Q4m+3",
+      "raw_model_latex": "U \\cong P ^ { 4 l + 3 } \\times Q ^ { 4 m + 3 }",
+      "native_glyph_agreement_before_reconciliation": 0.8889,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_192",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            267.082,
+            398.32364474843746,
+            328.19454797999987,
+            411.41057464843743
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g = ̂ gP + ̂ gQ,",
+      "raw_model_latex": "\\widehat { g } = \\widehat { g } _ { P } + \\widehat { g } _ { Q } ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_193",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            185.37300000000002,
+            474.79761574843747,
+            409.90354798,
+            490.36357464843746
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ gP = dr ⊗ dr + r2gP , ̂ gQ = ds ⊗ ds + s2gQ,",
+      "raw_model_latex": "\\widehat { g } _ { P } = d r \\otimes d r + r ^ { 2 } g _ { P } , \\quad \\widehat { g } _ { Q } = d s \\otimes d s + s ^ { 2 } g _ { Q } ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_194",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            224.772,
+            552.8266157484376,
+            370.00581887999994,
+            565.9797065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "αi ∧ (dαi) 2l+1 ∧ βi ∧ (dβi) 2m+1",
+      "raw_model_latex": "\\alpha _ { i } \\wedge ( d \\alpha _ { i } ) ^ { 2 l + 1 } \\wedge \\beta _ { i } \\wedge ( d \\beta _ { i } ) ^ { 2 m + 1 }",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_195",
+      "locations": [
+        {
+          "page": 23,
+          "bbox": [
+            126.221,
+            697.5806447484375,
+            469.0493134999999,
+            710.6665746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "̂ g(R, V ) = dr(R) dr(V ) = r dr(V ), ̂ g(S, V ) = ds(S) ds(V ) = s ds(V ),",
+      "raw_model_latex": "\\widehat { g } ( R , V ) = d r ( R ) \\, d r ( V ) = r \\, d r ( V ) , \\quad \\widehat { g } ( S , V ) = d s ( S ) \\, d s ( V ) = s \\, d s ( V ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_196",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            153.00599999999997,
+            110.16264474843751,
+            442.27009696999994,
+            134.6583800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "g(Zi, ·) = αi, g(Wi, ·) = βi, g(·, Fi ·) = 1 2 (dαi + dβi).",
+      "raw_model_latex": "g ( Z _ { i } , \\cdot ) = \\alpha _ { i } , \\quad g ( W _ { i } , \\cdot ) = \\beta _ { i } , \\quad g ( \\cdot , F _ { i } \\cdot ) = \\frac { 1 } { 2 } \\left ( d \\alpha _ { i } + d \\beta _ { i } \\right ) .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_197",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.08866787999995,
+            168.8536157484374,
+            370.57254797999997,
+            183.0677065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "F 2 i = - Id +αi ⊗ Zi + βi ⊗ Wi, (5.13)",
+      "raw_model_latex": "F _ { i } ^ { 2 } = - \\, I d + \\alpha _ { i } \\otimes Z _ { i } + \\beta _ { i } \\otimes W _ { i } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8182,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_198",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.09112017999979,
+            188.13264474843743,
+            373.2695479799998,
+            198.9477065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "FiFj = Fk + αj ⊗ Zi + βj ⊗ Wi, (5.14)",
+      "raw_model_latex": "F _ { i } F _ { j } = F _ { k } + \\alpha _ { j } \\otimes Z _ { i } + \\beta _ { j } \\otimes W _ { i } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8636,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_199",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.08813177999969,
+            204.9316447484374,
+            359.3465479799997,
+            215.74770656515204
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "FiZj = Zk, FiWj = Wk, (5.15)",
+      "raw_model_latex": "F _ { i } Z _ { j } = Z _ { k } , \\quad F _ { i } W _ { j } = W _ { k } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8235,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_200",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.08823724999957,
+            221.73164474843736,
+            349.1466449499996,
+            232.40570656515195
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "dαi + dβi = 2g(·, Fi·). (5.16)",
+      "raw_model_latex": "d \\alpha _ { i } + d \\beta _ { i } = 2 g ( \\cdot , F _ { i } \\cdot ) .",
+      "native_glyph_agreement_before_reconciliation": 0.85,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_201",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.09399999999965,
+            259.05864474843736,
+            383.2005479799996,
+            269.873706565152
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.17) [Zi, Zj] = 2Zk, [Wi, Wj] = 2Wk,",
+      "raw_model_latex": "[ Z _ { i } , Z _ { j } ] = 2 Z _ { k } , \\quad [ W _ { i } , W _ { j } ] = 2 W _ { k } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8696,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_202",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.0939999999996,
+            293.4176447484373,
+            440.88054798,
+            317.9133800484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.18) αi = 1 2 ιZj dαk = - 1 2 ιZk dαj, βi = 1 2 ιWj dβk = - 1 2 ιWk dβj,",
+      "raw_model_latex": "\\alpha _ { i } = \\frac { 1 } { 2 } \\iota _ { Z _ { j } } d \\alpha _ { k } = - \\frac { 1 } { 2 } \\iota _ { Z _ { k } } d \\alpha _ { j } , \\quad \\beta _ { i } = \\frac { 1 } { 2 } \\iota _ { W _ { j } } d \\beta _ { k } = - \\frac { 1 } { 2 } \\iota _ { W _ { k } } d \\beta _ { j } ,",
+      "native_glyph_agreement_before_reconciliation": 0.9333,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_203",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.09400000000005,
+            341.22464474843747,
+            348.55692576000007,
+            352.56728835910025
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(5.19) ιZa dβb = ιWa dαb = 0.",
+      "raw_model_latex": "\\iota _ { Z _ { a } } d \\beta _ { b } = \\iota _ { W _ { a } } d \\alpha _ { b } = 0 .",
+      "native_glyph_agreement_before_reconciliation": 0.8421,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_204",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            78.09399999999994,
+            377.94164474843745,
+            485.6686466299999,
+            388.6677065651521
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "(∇XFi)Y = g(πEX, πEY )Zi - αi(Y )πEX + g(πF X, πF Y )Wi - βi(Y )πF X. (5.20)",
+      "raw_model_latex": "( \\nabla _ { X } F _ { i } ) Y = g ( \\pi _ { \\mathcal { E } } X , \\pi _ { \\mathcal { E } } Y ) Z _ { i } - \\alpha _ { i } ( Y ) \\pi _ { \\mathcal { E } } X + g ( \\pi _ { \\mathcal { F } } X , \\pi _ { \\mathcal { F } } Y ) W _ { i } - \\beta _ { i } ( Y ) \\pi _ { \\mathcal { F } } X .",
+      "native_glyph_agreement_before_reconciliation": 0.9434,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_205",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            197.5399999999999,
+            453.80543634843747,
+            397.73554797999986,
+            469.1827065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Zi = ξP i , Wi = ξQ i , Fi = ϕPi ⊕ ϕQi .",
+      "raw_model_latex": "Z _ { i } = \\xi _ { i } ^ { P } , \\quad W _ { i } = \\xi _ { i } ^ { Q } , \\quad F _ { i } = \\phi _ { i } ^ { P } \\oplus \\phi _ { i } ^ { Q } .",
+      "native_glyph_agreement_before_reconciliation": 0.8261,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_206",
+      "locations": [
+        {
+          "page": 24,
+          "bbox": [
+            142.792,
+            504.4416447484375,
+            452.47902342999987,
+            515.1157065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Zi = -IiR, Wi = -IiS, FiX = IiX - αi(X)R - βi(X)S.",
+      "raw_model_latex": "Z _ { i } = - I _ { i } R , \\quad W _ { i } = - I _ { i } S , \\quad F _ { i } X = I _ { i } X - \\alpha _ { i } ( X ) R - \\beta _ { i } ( X ) S .",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_207",
+      "locations": [
+        {
+          "page": 25,
+          "bbox": [
+            147.516,
+            214.3816157484374,
+            447.75749614,
+            226.49338004843742
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "B = S4l+3/Γ, F = S4m+3 , ρ : Γ ↪→ Sp(1) ⊂ Sp(m + 1),",
+      "raw_model_latex": "B = S ^ { 4 l + 3 } / \\Gamma , \\quad F = S ^ { 4 m + 3 } , \\quad \\rho \\colon \\Gamma \\hookrightarrow S p ( 1 ) \\subset S p ( m + 1 ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.9851,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_208",
+      "locations": [
+        {
+          "page": 25,
+          "bbox": [
+            180.24500000000003,
+            251.29361574843745,
+            415.02693071,
+            263.4063800484374
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "M = (S4l+3 × S4m+3 )/Γ, q · (x, y) = (qx, qy),",
+      "raw_model_latex": "M = ( S ^ { 4 l + 3 } \\times S ^ { 4 m + 3 } ) / \\Gamma , \\quad q \\cdot ( x , y ) = ( q x , q y ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_209",
+      "locations": [
+        {
+          "page": 25,
+          "bbox": [
+            217.485,
+            440.0290993484374,
+            377.79065577,
+            453.82321404843736
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "M ∼= ( ˜ P × ˜Q)/Γ, Γ ∼= π1(M),",
+      "raw_model_latex": "M \\cong ( \\tilde { P } \\times \\tilde { Q } ) / \\Gamma , \\quad \\Gamma \\cong \\pi _ { 1 } ( M ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.8235,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_210",
+      "locations": [
+        {
+          "page": 25,
+          "bbox": [
+            218.68400000000003,
+            691.3766447484376,
+            376.5934652699999,
+            708.3085746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "Φ : ( ˜ P × ˜Q, g ˜ P + g ˜ Q) -→ ( ˜ M, ˜ g),",
+      "raw_model_latex": "\\Phi \\colon ( P \\times \\mathcal { Q } , \\, g _ { \\widetilde { P } } + g _ { \\widetilde { Q } } ) \\longrightarrow ( M , \\widetilde { g } ) ,",
+      "native_glyph_agreement_before_reconciliation": 0.9143,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_211",
+      "locations": [
+        {
+          "page": 26,
+          "bbox": [
+            187.81400000000002,
+            292.6836447484375,
+            407.46701449,
+            309.6145746484375
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "fP (p) = pr ˜ P γ(p, q0), fQ(q) = pr ˜ Q γ(p0, q),",
+      "raw_model_latex": "f _ { P } ( p ) = \\text {pr} _ { \\widetilde { P } } \\gamma ( p , q _ { 0 } ) , \\quad f _ { Q } ( q ) = \\text {pr} _ { \\widetilde { Q } } \\gamma ( p _ { 0 } , q ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_212",
+      "locations": [
+        {
+          "page": 26,
+          "bbox": [
+            196.06900000000002,
+            356.17243634843726,
+            399.20654798,
+            376.38257464843747
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "pr∗˜ P ai = ˜αi = γ ∗ ˜αi = γ ∗ pr∗˜ P ai = pr∗˜ P f ∗ P ai,",
+      "raw_model_latex": "\\text {pr} _ { \\widetilde { P } } ^ { * } a _ { i } = \\widetilde { \\alpha } _ { i } = \\gamma ^ { * } \\widetilde { \\alpha } _ { i } = \\gamma ^ { * } \\text {pr} _ { \\widetilde { P } } ^ { * } a _ { i } = \\text {pr} _ { \\widetilde { P } } ^ { * } f _ { P } ^ { * } a _ { i } ,",
+      "native_glyph_agreement_before_reconciliation": 0.8788,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_213",
+      "locations": [
+        {
+          "page": 26,
+          "bbox": [
+            183.91699999999997,
+            515.8526447484375,
+            411.35765331,
+            526.5797065651522
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model + conservative native PDF glyph reconciliation",
+      "native_text": "f · (p, q) = (f(p), ρ(f)(q)), f ∈ ΓP = π1(B),",
+      "raw_model_latex": "f \\cdot ( p , q ) = ( f ( p ) , \\rho ( f ) ( q ) ) , \\quad f \\in \\Gamma _ { P } = \\pi _ { 1 } ( B ) ,",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": []
+    }
+  ]
+}

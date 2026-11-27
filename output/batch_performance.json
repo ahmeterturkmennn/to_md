@@ -1,0 +1,371 @@
+{
+  "script_version": "2.0.0-stage1",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "packages": {
+    "docling": "2.154.0",
+    "docling-slim": "2.154.0",
+    "docling-core": "2.108.0",
+    "docling-ibm-models": "4.0.5",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "transformers": "5.20.2",
+    "PyMuPDF": "2.2",
+    "pylatexenc": "2.11",
+    "onnxruntime": "1.32.0"
+  },
+  "device": "cuda",
+  "threads": 4,
+  "cache_pages": 2,
+  "cache_mb": 64,
+  "document_concurrency": 1,
+  "measurements": "wall time; conversion includes all Docling stages, not pure GPU kernel time",
+  "documents": [
+    {
+      "source_pdf": "/kaggle/working/to_md/2611.33077v1.pdf",
+      "output": "/kaggle/working/output/2611.33077v1",
+      "status": "success",
+      "pdf_pages": 27,
+      "model_initialization_seconds": 30.699340173000024,
+      "conversion_seconds": 360.828413717,
+      "postprocessing_seconds": 12.210867816000132,
+      "export_validation_seconds": 0.13897230700013097,
+      "runtime_import_seconds": 8.505504183,
+      "ocr_decision_seconds": 0.1070156860000111,
+      "converter_reused": false,
+      "docling_total_seconds": 400.14315589599994,
+      "checkpoint_export_seconds": 0.12640779000003022,
+      "page_cache": {
+        "misses": 132,
+        "peak_retained_bytes": 9605823,
+        "evictions": 128,
+        "hits": 464
+      },
+      "commit_verification_seconds": 0.05021255799999835,
+      "memory": {
+        "rss_peak_bytes": 3710582784,
+        "rss_end_bytes": 3185938432,
+        "cuda_peak_allocated_bytes": 5872160768,
+        "cuda_peak_reserved_bytes": 11062476800
+      },
+      "total_seconds": 412.95862145499996,
+      "seconds_per_page": 15.294763757592591
+    },
+    {
+      "source_pdf": "/kaggle/working/to_md/document.pdf",
+      "output": "/kaggle/working/output/document",
+      "status": "success",
+      "pdf_pages": 11,
+      "model_initialization_seconds": 0.0,
+      "conversion_seconds": 31.076366610999912,
+      "postprocessing_seconds": 8.587296134999974,
+      "export_validation_seconds": 0.1281269460001795,
+      "runtime_import_seconds": 2.4159000076906523e-05,
+      "ocr_decision_seconds": 0.05417310300003919,
+      "converter_reused": true,
+      "docling_total_seconds": 31.131634550000058,
+      "checkpoint_export_seconds": 0.09260369400010404,
+      "page_cache": {
+        "misses": 59,
+        "peak_retained_bytes": 10926635,
+        "evictions": 55,
+        "hits": 247
+      },
+      "commit_verification_seconds": 0.05171793500005606,
+      "memory": {
+        "rss_peak_bytes": 3926896640,
+        "rss_end_bytes": 3548307456,
+        "cuda_peak_allocated_bytes": 5324881920,
+        "cuda_peak_reserved_bytes": 11062476800
+      },
+      "total_seconds": 40.28719300499995,
+      "seconds_per_page": 3.662472091363632
+    },
+    {
+      "source_pdf": "/kaggle/working/to_md/medical_compression.pdf",
+      "output": "/kaggle/working/output/medical_compression",
+      "status": "success",
+      "pdf_pages": 7,
+      "model_initialization_seconds": 0.0,
+      "conversion_seconds": 1.9671737130000793,
+      "postprocessing_seconds": 1.2078677840000864,
+      "export_validation_seconds": 0.052082069999983105,
+      "runtime_import_seconds": 1.4021000083630497e-05,
+      "ocr_decision_seconds": 0.02851649699994141,
+      "converter_reused": true,
+      "docling_total_seconds": 1.9963634140000295,
+      "checkpoint_export_seconds": 0.03152163000004293,
+      "page_cache": {
+        "misses": 26,
+        "peak_retained_bytes": 6772181,
+        "evictions": 22,
+        "hits": 12
+      },
+      "commit_verification_seconds": 0.023160749999988184,
+      "memory": {
+        "rss_peak_bytes": 3755405312,
+        "rss_end_bytes": 3644555264,
+        "cuda_peak_allocated_bytes": 1433614848,
+        "cuda_peak_reserved_bytes": 11062476800
+      },
+      "total_seconds": 3.642290465999963,
+      "seconds_per_page": 0.5203272094285661
+    },
+    {
+      "source_pdf": "/kaggle/working/to_md/paper.pdf",
+      "output": "/kaggle/working/output/paper",
+      "status": "success",
+      "pdf_pages": 5,
+      "model_initialization_seconds": 0.0,
+      "conversion_seconds": 8.795608308000055,
+      "postprocessing_seconds": 3.1485675879999917,
+      "export_validation_seconds": 0.07708317700007683,
+      "runtime_import_seconds": 1.3401999922280083e-05,
+      "ocr_decision_seconds": 0.032820463000007294,
+      "converter_reused": true,
+      "docling_total_seconds": 8.829104037999969,
+      "checkpoint_export_seconds": 0.06804771899999196,
+      "page_cache": {
+        "misses": 26,
+        "peak_retained_bytes": 8521300,
+        "evictions": 22,
+        "hits": 418
+      },
+      "commit_verification_seconds": 0.022759088000043448,
+      "memory": {
+        "rss_peak_bytes": 3766296576,
+        "rss_end_bytes": 3765891072,
+        "cuda_peak_allocated_bytes": 1781359616,
+        "cuda_peak_reserved_bytes": 11062476800
+      },
+      "total_seconds": 12.436782451,
+      "seconds_per_page": 2.4873564902
+    }
+  ],
+  "summary": {
+    "seconds": 469.753824411,
+    "counts": {
+      "success": 4
+    },
+    "processed_pages": 50,
+    "processed_seconds_per_page": 9.386497747539998,
+    "phase_totals_seconds": {
+      "model_initialization_seconds": 30.699340173000024,
+      "conversion_seconds": 402.66756234900004,
+      "postprocessing_seconds": 25.154599323000184,
+      "export_validation_seconds": 0.3962645000003704
+    }
+  },
+  "effective_pipeline_options": {
+    "False": {
+      "document_timeout": null,
+      "accelerator_options": {
+        "num_threads": 4,
+        "device": "cuda",
+        "cuda_use_flash_attention2": false
+      },
+      "enable_remote_services": false,
+      "allow_external_plugins": false,
+      "artifacts_path": null,
+      "do_picture_classification": false,
+      "picture_classification_options": {
+        "engine_options": {
+          "engine_type": "transformers",
+          "top_k": null
+        },
+        "model_spec": {
+          "name": "document_figure_classifier_v2",
+          "repo_id": "docling-project/DocumentFigureClassifier-v2.5",
+          "revision": "main",
+          "engine_overrides": {}
+        }
+      },
+      "do_picture_description": false,
+      "picture_description_options": {
+        "batch_size": 8,
+        "scale": 2.0,
+        "picture_area_threshold": 0.05,
+        "classification_allow": null,
+        "classification_deny": null,
+        "classification_min_confidence": 0.0
+      },
+      "do_chart_extraction": false,
+      "chart_extraction_options": {
+        "engine_options": {
+          "engine_type": "auto_inline",
+          "prefer_vllm": false,
+          "trust_remote_code": false
+        },
+        "model_spec": {
+          "name": "Granite-Vision-4.1-4B",
+          "default_repo_id": "ibm-granite/granite-vision-4.1-4b",
+          "revision": "dd48e97503de471803850df70843cf9eb5da8712",
+          "prompt": "<chart2csv>",
+          "response_format": "plaintext",
+          "supported_engines": [
+            "api_openai",
+            "api_ollama",
+            "api_lmstudio",
+            "transformers",
+            "mlx"
+          ],
+          "engine_overrides": {
+            "transformers": {
+              "repo_id": null,
+              "revision": null,
+              "torch_dtype": "bfloat16",
+              "min_engine_version": null,
+              "extra_config": {
+                "transformers_model_type": "automodel-imagetexttotext"
+              }
+            },
+            "mlx": {
+              "repo_id": null,
+              "revision": null,
+              "torch_dtype": null,
+              "min_engine_version": "0.7.0",
+              "extra_config": {}
+            }
+          },
+          "api_overrides": {
+            "api_lmstudio": {
+              "params": {
+                "model": "granite-vision-4.1-4b"
+              }
+            },
+            "api_ollama": {
+              "params": {
+                "model": "granite-vision-4.1-4b"
+              }
+            },
+            "api_openai": {
+              "params": {
+                "model": "granite-vision-4.1-4b"
+              }
+            }
+          },
+          "trust_remote_code": true,
+          "stop_strings": [],
+          "temperature": 0.0,
+          "max_new_tokens": 4096,
+          "extra_generation_config": {}
+        },
+        "chart2csv": true,
+        "chart2summary": false,
+        "chart2code": false,
+        "scale": 4.0,
+        "output_format": "granite_vision_charts",
+        "use_natural_language_prompts": false
+      },
+      "do_media_conversion": false,
+      "keep_media": false,
+      "media_asr_options": {
+        "kind": "inline_model_options",
+        "repo_id": "tiny",
+        "verbose": true,
+        "timestamps": true,
+        "temperature": 0.0,
+        "max_new_tokens": 256,
+        "max_time_chunk": 30.0,
+        "torch_dtype": null,
+        "supported_devices": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      "images_scale": 2.0,
+      "generate_page_images": true,
+      "generate_picture_images": true,
+      "do_table_structure": true,
+      "extract_form_fields": false,
+      "do_ocr": false,
+      "do_code_enrichment": false,
+      "do_formula_enrichment": true,
+      "force_backend_text": false,
+      "table_structure_options": {},
+      "ocr_options": {
+        "mode": "default",
+        "lang": [],
+        "scale": 3.0,
+        "replace_broken_text_layer": false,
+        "force_full_page_ocr": false
+      },
+      "layout_options": {
+        "keep_empty_clusters": false,
+        "skip_cell_assignment": false,
+        "create_orphan_clusters": true
+      },
+      "code_formula_options": {
+        "engine_options": {
+          "engine_type": "auto_inline",
+          "prefer_vllm": false,
+          "trust_remote_code": false
+        },
+        "model_spec": {
+          "name": "CodeFormulaV2",
+          "default_repo_id": "docling-project/CodeFormulaV2",
+          "revision": "main",
+          "prompt": "",
+          "response_format": "plaintext",
+          "supported_engines": null,
+          "engine_overrides": {
+            "transformers": {
+              "repo_id": null,
+              "revision": null,
+              "torch_dtype": null,
+              "min_engine_version": null,
+              "extra_config": {
+                "transformers_model_type": "automodel-imagetexttotext",
+                "extra_generation_config": {
+                  "skip_special_tokens": false
+                },
+                "torch_dtype": "bfloat16"
+              }
+            }
+          },
+          "api_overrides": {},
+          "trust_remote_code": false,
+          "stop_strings": [
+            "</doctag>",
+            "<end_of_utterance>"
+          ],
+          "temperature": 0.0,
+          "max_new_tokens": 4096,
+          "extra_generation_config": {}
+        },
+        "scale": 2.0,
+        "max_size": null,
+        "extract_code": true,
+        "extract_formulas": true,
+        "expansion_factor": 0.0,
+        "stop_on_repetition": true
+      },
+      "use_embedded_picture_images": false,
+      "generate_table_images": false,
+      "generate_parsed_pages": false,
+      "use_reading_order_separators": true,
+      "heading_hierarchy_options": {
+        "enabled": false,
+        "use_bookmarks": true,
+        "use_numbering": true,
+        "use_style": true,
+        "use_font_style": true,
+        "style_size_tolerance": 0.05,
+        "numbering_schemes": null,
+        "numbering_keywords": {},
+        "numbering_number_words": [],
+        "max_level": 6,
+        "bookmark_match_threshold": 0.8
+      },
+      "script_position_options": {
+        "enabled": false
+      },
+      "ocr_batch_size": 4,
+      "layout_batch_size": 4,
+      "table_batch_size": 4,
+      "batch_polling_interval_seconds": 0.5,
+      "queue_max_size": 100,
+      "stage_shutdown_timeout_seconds": 15.0
+    }
+  }
+}
